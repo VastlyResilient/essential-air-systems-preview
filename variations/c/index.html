@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Essential Air Systems | Heating and cooling in Trumbull, CT</title>
+<meta name="description" content="Essential Air Systems: home and commercial heating and cooling solutions in Connecticut. Based in Trumbull, CT. Free evaluation and free estimates.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+<link rel="icon" href="../../preview-media/logo-eas.png">
+<link rel="preload" as="image" href="../../preview-media/outdoor-condensers-pair.jpg">
+<style>
+
+:root{
+  --bg:#fcfcfa; --ink:#242424; --gray:#616161; --green:#2B9DB5; --tint:#e3f1f4; --cream:#f5f5e9; --off:#fffffa;
+  --dim:rgba(0,0,0,.45); --glass:rgba(255,255,255,.75);
+  --display:"Manrope",Arial,sans-serif; --ui:"Manrope",Arial,sans-serif;
+  --img-hero:url("../../preview-media/outdoor-condensers-pair.jpg");
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--green)}            /* body colour under the footer is green [m] */
+body{font-family:var(--ui);color:var(--ink);background:var(--green);-webkit-font-smoothing:antialiased}
+#main{background:var(--bg);position:relative;overflow:clip}
+body,h1,h2,h3,p,a,span,li,div{font-feature-settings:"liga" 0,"ss01" 1} /* Framer presets: liga off, ss01 on [m] */
+img{display:block}
+.h-xl{font-family:var(--display);font-weight:400;font-variation-settings:"wght" 585;font-size:80px;line-height:84px;letter-spacing:-3.2px}   /* [m] */
+.h-svc{font-family:var(--display);font-weight:400;font-variation-settings:"wght" 500;font-size:120px;line-height:120px;letter-spacing:-4.8px} /* [m] */
+.h-card{font-family:var(--display);font-weight:400;font-variation-settings:"wght" 585;font-size:45px;line-height:49.5px;letter-spacing:-1.8px} /* [m] */
+.h-30{font-family:var(--display);font-weight:400;font-variation-settings:"wght" 585;font-size:30px;line-height:39px;letter-spacing:-1.2px}     /* [m] */
+.t-20{font-weight:600;font-size:20px;line-height:27px;letter-spacing:-.6px}   /* [m] */
+.t-17{font-weight:600;font-size:17px;line-height:25.5px;letter-spacing:-.51px} /* [m] */
+.t-15{font-weight:600;font-size:15px;line-height:22.5px;letter-spacing:-.45px} /* [m] */
+.t-13{font-weight:600;font-size:13px;line-height:19.5px;letter-spacing:-.325px} /* [m] */
+
+/* ---------- NAV ---------- */
+.nav{position:fixed;z-index:50;top:30px;left:30px;height:60px;display:flex;align-items:center;gap:0;background:#fff;border-radius:72px;padding:0 16px 0 16px;transition:opacity .4s}
+.logo{display:flex;align-items:center;gap:6px;font-weight:700;font-size:19px;letter-spacing:-.7px;color:var(--ink);text-decoration:none;margin:0 18px 0 8px;white-space:nowrap}
+.logo sup{font-size:10px;font-weight:600;letter-spacing:0;margin-left:-3px}
+.logo .mk{width:25px;height:25px}
+.nav a.l{display:block;width:113px;text-align:center;padding:7px 0;border-radius:40px;color:var(--ink);text-decoration:none;transition:background .3s,color .3s}
+.nav a.l:hover{background:var(--green);color:#fff}
+.ham{display:none}
+.book{position:absolute;z-index:5;top:30px;right:30px;height:60px;display:flex;align-items:center;background:var(--ink);color:var(--off);border-radius:40px;padding:0 70px 0 20px;text-decoration:none;opacity:0;transform:scale(.9) translateY(10px);transition:opacity .5s cubic-bezier(.3,1.35,.5,1) 1.55s,transform .55s cubic-bezier(.3,1.35,.5,1) 1.55s}
+.book img{position:absolute;right:-2px;top:-2px;width:64px;height:64px;border-radius:50%;border:2px solid #fff;background:#fff;object-fit:contain;padding:7px}
+.book i{position:absolute;right:54px;top:24px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--ink)}
+.ready .book{opacity:1;transform:none}
+
+/* ---------- SCROLL SECTION (hero + statement + comparison) ---------- */
+.scroll-sec{position:relative;width:100%;overflow:clip}
+.hero{position:sticky;top:0;height:100vh;min-height:100vh;width:100%;transform-origin:50% 50%;will-change:transform}
+.hero-bg{position:absolute;inset:0}
+.intro-wrap,.blur-wrap{position:absolute;inset:0;padding:20px;display:flex;align-items:center;justify-content:center}
+/* Hero BG Intro: container 50%x50% scale .3 -> 100% scale 1, tween .75s delay .3 ease(.87,0,.13,1) [m] */
+.intro-frame{position:relative;width:50%;height:50%;transform:scale(.3);border-radius:40px;overflow:clip;display:flex;align-items:center;justify-content:center;
+  transition:width .75s cubic-bezier(.87,0,.13,1) .55s,height .75s cubic-bezier(.87,0,.13,1) .55s,transform .75s cubic-bezier(.87,0,.13,1) .55s} /* authored delay .3s [m]; lengthened to .55s so the frame/headline overlap matches the observed live timeline (the live appear-trigger fires ~0.25s after the text onMount clock) [e] */
+.intro-img{flex:none;width:300%;height:300%;background:var(--img-hero) 62% 60%/cover no-repeat;transition:width .75s cubic-bezier(.87,0,.13,1) .55s,height .75s cubic-bezier(.87,0,.13,1) .55s}
+.intro-dark{position:absolute;inset:0;background:var(--ink);opacity:0;transition:opacity .75s cubic-bezier(.87,0,.13,1) .55s}
+.ready .intro-frame{width:100%;height:100%;transform:none}
+.ready .intro-img{width:100%;height:100%}
+.ready .intro-dark{opacity:.4}
+.blur-wrap{pointer-events:none}
+/* Hero BG Scroll variant: backdrop blur(10px) + rgba(0,0,0,.45) layer, opacity 0->1, tween 1.06s ease(.4,0,.2,1) [m] */
+.blur-bg{width:100%;height:100%;border-radius:40px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);background:var(--dim);opacity:0;transition:opacity 1.06s cubic-bezier(.4,0,.2,1)}
+.blur-on .blur-bg{opacity:1}
+
+.inside{position:relative;z-index:1;min-height:100vh;padding:160px 80px 60px;display:flex;flex-direction:column;justify-content:space-between;color:var(--off);will-change:transform}
+.hero h1{max-width:1000px}
+.w{display:inline-block;white-space:pre}
+/* word appear: blur(5px) opacity 0 scale .9 y 2 -> clear; spring .66s bounce .29; startDelay .95s [m]; css curve [e] */
+.hero h1 .w{opacity:.001;filter:blur(5px);transform:scale(.9) translateY(2px);transform-origin:0 50%;transition:opacity .5s ease,filter .55s ease,transform .7s cubic-bezier(.3,1.35,.5,1)}
+.ready .hero h1 .w{opacity:1;filter:blur(0);transform:none}
+.sub{margin-top:30px;max-width:340px}
+.sub .ln{display:block;opacity:.001;filter:blur(5px);transform:scale(.95) translateY(2px);transform-origin:0 50%;transition:opacity .6s ease,filter .6s ease,transform .86s cubic-bezier(.3,1.35,.5,1)}
+.ready .sub .ln{opacity:1;filter:none;transform:none}
+.btns{display:flex;align-items:center;gap:20px;margin-top:40px}
+.pop{opacity:.001;transform:scale(.9) translateY(10px);transition:opacity .46s ease,transform .5s cubic-bezier(.3,1.35,.5,1)}
+.ready .pop{opacity:1;transform:none}
+.btn-g{display:flex;align-items:center;gap:22px;background:var(--green);color:var(--off);border-radius:40px;padding:10px 15px;height:43px;text-decoration:none}
+.btn-g.pop{transition:opacity .46s ease,transform .5s cubic-bezier(.3,1.35,.5,1),background .3s 0s,color .3s 0s}
+.btn-g i{width:10px;height:10px;border-radius:50%;background:var(--off);transition:background .3s}
+.btn-g:hover{background:var(--off);color:var(--ink)}.btn-g:hover i{background:var(--green)}
+.lnk{display:flex;align-items:center;gap:8px;color:var(--off);text-decoration:none}
+.lnk b{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:13px;transition:background .3s}
+.lnk:hover b{background:var(--green)}
+.bottom{display:flex;justify-content:space-between;align-items:flex-end}
+.proof .place{display:flex;align-items:center;gap:10px}
+.proof .place i{width:10px;height:10px;border-radius:50%;background:var(--green);box-shadow:0 0 0 2px var(--glass)}
+.proof .hrs{margin-top:8px;max-width:420px}
+.proof a{color:inherit;text-decoration:none}
+.case{width:450px;height:218px;background:var(--cream);border-radius:30px;padding:10px;display:flex;gap:10px;color:var(--ink);text-decoration:none}
+.case .ph{width:153px;flex:none;border-radius:22px;background:url("../../preview-media/attic-air-handler-wide.jpg") center/cover;position:relative;transition:filter .4s}
+.case:hover .ph{filter:blur(6px)}
+.case .ph span{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-weight:700;font-size:13px}
+.case .tx{flex:1;background:var(--off);border-radius:22px;display:flex;flex-direction:column;justify-content:space-between;padding:18px 18px 14px}
+.chip-d{display:inline-block;background:var(--ink);color:var(--off);border-radius:40px;padding:4px 9px;font-size:13px;font-weight:600;letter-spacing:-.3px}
+.case .num{display:flex;align-items:center;gap:12px;border-top:1px solid #ecece4;padding-top:12px}
+.case .num b{font-size:30px;font-weight:600;letter-spacing:-1.2px}
+.sub{max-width:380px}
+
+/* statement (Problem Intro): sticky 100vh, scrub per word [m] */
+.problem{position:sticky;top:0;height:100vh;z-index:1;pointer-events:none;display:flex;align-items:center;justify-content:center;padding:0 60px}
+.statement{max-width:1000px;text-align:center;color:var(--off)}
+.statement .w{transform-origin:0 50%;will-change:opacity,filter,transform}
+.scroll-space{height:100vh}
+
+/* comparison */
+.cmp{position:relative;z-index:1;background:var(--bg);padding:60px 0}
+.cmp-inner{max-width:1600px;margin:0 auto;padding:0 60px;position:relative}
+.cmp-sticky{position:sticky;top:0;height:100vh;z-index:1;display:flex;align-items:center;justify-content:center}
+.cmp-text{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:100%;z-index:2;text-align:center;pointer-events:none}
+.cmp-text .head{will-change:transform,opacity}
+.cmp-text h2{transform-style:preserve-3d;will-change:transform,opacity}
+.g{color:var(--gray)}
+.cmp-cards{position:relative;width:100%;height:100vh;z-index:1;display:flex;align-items:center;justify-content:center;will-change:transform,opacity}
+.comp{position:relative;width:1080px;height:min(800px,100%);display:flex;align-items:center;justify-content:center}
+.cc{position:absolute;left:50%;top:50%;width:500px;height:min(650px,100%);margin:calc(min(650px,100%) / -2) 0 0 -250px;border-radius:40px;padding:50px;display:flex;flex-direction:column;justify-content:space-between;
+  transition:transform .76s cubic-bezier(.3,1.3,.5,1)}  /* spring .76 bounce .29 [m]; curve [e] */
+.cc .in{display:flex;flex-direction:column;justify-content:space-between;height:100%;transition:opacity .6s ease}
+.cc.before{background:var(--cream);z-index:1}
+.cc.after{background:var(--green);color:#fff;z-index:0;transform:scale(.8)}
+.comp.show .before{transform:translateX(-260px)}
+.comp.show .before .in{opacity:1}
+.comp.show .after{transform:translateX(260px)}
+.cc .lab{font-size:13px;font-weight:600;color:var(--gray);margin-bottom:4px}
+.cc.after .lab{color:rgba(255,255,255,.85)}
+.cc .lg{display:flex;align-items:center;gap:6px;font-weight:700;font-size:25px;letter-spacing:-1px}
+.cc .go{display:inline-flex;margin-top:26px;background:var(--off);color:var(--ink);border-radius:40px;padding:10px 16px;text-decoration:none}
+.cc .lg svg{width:28px;height:28px}
+.cc h3{margin-top:28px}
+.cc ul{list-style:none;display:flex;flex-direction:column;gap:19px}
+.cc li{display:flex;align-items:flex-start;gap:10px;line-height:22px;font-size:15px;font-weight:600;letter-spacing:-.45px}
+.cc li i{flex:none;width:25px;height:25px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:13px;background:var(--ink);color:#fff}
+.cc.after li i{background:#fff;color:var(--ink)}
+.trig{height:100vh}.stopper{height:50vh}
+
+/* ---------- SERVICES ---------- */
+.services{position:relative;padding:120px 0;background:var(--bg)}
+.svc-inner{max-width:1600px;margin:0 auto;padding:0 60px;display:flex;flex-direction:column;gap:80px}
+.svc-stick{display:flex;flex-direction:column;gap:30px}
+.bar{position:sticky;top:130px;background:var(--bg);display:flex;flex-direction:column;gap:50px;transform-origin:50% 0;will-change:transform,opacity}
+.bar p.d{max-width:750px;color:var(--gray);font-weight:600;font-size:30px;line-height:39px;letter-spacing:-1.2px}
+.bar p.d span{color:var(--green)}
+.bar small{display:block;font-size:11px;color:var(--gray);margin-top:12px;font-weight:500}
+.chart{display:flex;flex-direction:column;gap:14px}
+.chart .lgs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;background:var(--cream);border-radius:30px;padding:10px}
+.chart .lgs div{height:170px;background:#fff;border-radius:22px;display:grid;place-items:center;padding:24px}
+.chart .lgs img{max-width:100%;max-height:120px;object-fit:contain}
+.chart .cap{text-align:center;font-size:13px;font-weight:600;color:var(--gray)}
+.cards{display:flex;flex-direction:column;gap:10px}
+.wrap{position:sticky;top:0;height:100vh;padding:20px 0;display:flex;align-items:center;justify-content:center;pointer-events:none}
+.card{pointer-events:auto;width:100%;height:700px;max-height:100%;background:var(--cream);border-radius:40px;padding:10px;display:flex;gap:10px}
+.card .left{flex:1;display:flex;flex-direction:column;gap:10px}
+.card .panel{flex:1;background:var(--bg);border-radius:30px;padding:50px;display:flex;flex-direction:column;justify-content:space-between}
+.card .top{display:flex;justify-content:space-between;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--cream);border-radius:40px;padding:4px 10px 4px 6px;font-size:13px;font-weight:600}
+.pill svg{width:16px;height:16px}
+.card h3{margin-top:18px;max-width:450px}
+.card .ds{margin-top:22px;max-width:410px;color:var(--gray);font-weight:500;font-size:15px;line-height:23px;letter-spacing:-.3px}
+.offer h4{font-weight:600;font-size:17px;letter-spacing:-.5px;margin-bottom:14px}
+.offer div{display:flex;flex-wrap:wrap;gap:10px;max-width:440px}
+.offer span{background:var(--cream);border-radius:40px;padding:3px 9px;font-size:13px;font-weight:600;letter-spacing:-.3px}
+.gs{height:55px;border-radius:40px;background:var(--green);color:var(--off);display:grid;place-items:center;font-weight:600;font-size:17px;text-decoration:none}
+.card .right{flex:1;border-radius:30px;overflow:hidden;position:relative}
+.card .right .im{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;will-change:transform}
+.card .right .dk{position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.25))}
+.tchip{position:absolute;right:10px;bottom:10px;width:340px;border-radius:24px;padding:20px;color:#fff;background:rgba(30,36,42,.5);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.3);
+  opacity:0;transform:translate(30px,30px) rotate(-5deg) scale(.8);transition:opacity .45s ease,transform .56s cubic-bezier(.3,1.35,.5,1) .1s}
+.tchip.in{opacity:1;transform:none}
+.tchip p{font-size:15px;font-weight:600;line-height:22px;letter-spacing:-.4px;margin:0 0 14px}
+.tchip .who{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:600}
+.tchip .who img{width:33px;height:33px;border-radius:50%;object-fit:cover}
+.tchip .who small{display:block;opacity:.75;font-weight:500}
+
+
+/* ---------- SYSTEMS (reference "Team" block: accent rounded block, 2-col list of 6 rows + side card) ---------- */
+.team{padding:20px;background:var(--bg)}
+.team .blk{background:var(--green);color:var(--off);border-radius:40px;padding:120px 60px 60px}
+.team h2{max-width:900px}
+.team .rows{display:grid;grid-template-columns:1fr 1fr;column-gap:60px;margin-top:80px}
+.team .row{display:flex;align-items:center;gap:20px;padding:20px 0;border-top:1px solid rgba(255,255,255,.35)}
+.team .row img{flex:none;width:70px;height:70px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px var(--glass)}
+.team .row div{flex:1}
+.team .row small{display:block;font-size:15px;line-height:22.5px;letter-spacing:-.45px;font-weight:600;opacity:.9}
+.team .hire{margin-top:60px;background:var(--cream);color:var(--ink);border-radius:30px;padding:10px;display:flex;gap:10px;min-height:320px}
+.team .hire .ph{flex:1;border-radius:22px;overflow:hidden;position:relative;min-height:300px}
+.team .hire .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.team .hire .tx{flex:1;background:var(--off);border-radius:22px;padding:40px;display:flex;flex-direction:column;justify-content:space-between;gap:30px;align-items:flex-start}
+.team .hire p{color:var(--gray);margin-top:14px;max-width:440px}
+.rv{opacity:.001;transform:scale(.9) translateY(20px);transition:opacity .46s ease,transform .5s cubic-bezier(.3,1.35,.5,1)}
+.rv.in{opacity:1;transform:none}
+/* ---------- GALLERY (reference "Insights": title + link on the left, tall image cards) ---------- */
+.ins{padding:120px 0;background:var(--bg)}
+.ins-inner{max-width:1600px;margin:0 auto;padding:0 60px;display:grid;grid-template-columns:1fr 2fr;gap:20px}
+.ins .lft{display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;gap:30px;position:sticky;top:130px;align-self:start;min-height:300px}
+.ins .lft p{color:var(--gray);max-width:300px;margin-top:20px}
+.ins .grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.ins figure{position:relative;height:560px;border-radius:30px;overflow:hidden}
+.ins figure img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease,filter .6s ease}
+.ins figure:hover img{transform:scale(1.1);filter:blur(8px)}
+.ins figcaption{position:absolute;inset:0;display:flex;align-items:flex-end;padding:30px;color:var(--off);background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.6));transition:background .4s}
+/* mobile menu card */
+.menu{display:none}
+
+/* ---------- CTA + FOOTER REVEAL ---------- */
+.cta{position:relative;padding:20px;transform-origin:50% 0;will-change:transform}
+.cta .box{position:relative;height:1225px;border-radius:40px;overflow:hidden;background:url("../../preview-media/outdoor-mini-split-heat-pumps.jpg") center/cover no-repeat;color:var(--off);padding:60px 60px;display:flex;justify-content:space-between}
+.cta .box:before{content:"";position:absolute;inset:0;background:rgba(24,30,36,.5)}
+.cta h2{position:relative;font-size:80px;line-height:84px}
+.cta .form{position:relative;width:600px;border-radius:30px;background:rgba(255,255,255,.18);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.3);padding:30px;display:flex;flex-direction:column;gap:16px}
+.cta .form{align-self:flex-start}
+.cta .form label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;letter-spacing:-.3px}
+.cta .form input,.cta .form textarea{font:600 16px/22px var(--ui);color:var(--ink);border:0;outline:0;border-radius:20px;background:rgba(255,255,255,.85);padding:10px 16px;width:100%}
+.cta .form textarea{height:110px;resize:none}
+.cta .form input:focus,.cta .form textarea:focus{background:#fff;box-shadow:0 0 0 2px var(--green)}
+.cta .form button{font:600 15px/22px var(--ui);cursor:pointer;border:0;background:var(--ink);color:var(--off);border-radius:40px;padding:10px 18px}
+.cta .stats{position:absolute;right:60px;bottom:50px;display:flex;gap:80px;font-size:48px;line-height:50.4px;font-weight:600;letter-spacing:-1.9px}
+.cta .stats a{color:inherit;text-decoration:none;display:block;white-space:nowrap}
+.cta .stats small{display:block;font-size:13px;line-height:19.5px;letter-spacing:-.325px;font-weight:600;margin-bottom:6px}
+footer{position:relative;padding:20px;background:transparent;display:flex;flex-direction:column;align-items:center}
+.circle{position:absolute;left:calc(50% - 300px);top:calc(50% - 300px);width:600px;height:600px;border-radius:100%;background:var(--green);will-change:transform}
+.fcard{position:relative;width:100%;min-height:1211px;display:flex;flex-direction:column;justify-content:space-between;background:var(--cream);border-radius:40px;padding:120px 0 0;overflow:hidden;transform-origin:50% 100%;will-change:transform}
+.fcard .top{display:grid;grid-template-columns:1fr 1fr;padding:0 60px}
+.fcard h3{font-family:var(--display);font-weight:400;font-size:30px;line-height:39px;letter-spacing:-1.2px;margin:40px 0 20px}
+.fcard .em{height:42px;width:300px;border-radius:30px;background:#fff;display:flex;justify-content:space-between;align-items:center;padding:4px 4px 4px 16px;text-decoration:none;color:var(--ink);font-size:13px;font-weight:600}
+.fcard .em b{background:var(--green);border-radius:30px;color:#fff;font-size:13px;padding:8px 16px}
+.fcard nav{display:flex;flex-direction:column;gap:8px;font-family:var(--display);font-size:20px;margin-top:40px}
+.fcard a{color:inherit;text-decoration:none}
+.fcard .flogo{width:150px;background:#fff;border-radius:22px;padding:12px}
+.fcard .word{font-family:var(--display);font-variation-settings:"wght" 585;color:var(--green);font-size:120px;line-height:1.1;letter-spacing:-.04em;padding:0 60px 20px;margin-top:60px;overflow:hidden;white-space:nowrap}  /* size/lh/ls/wght [m] */
+
+/* ---------- PHONE (<810px) ---------- */
+@media (max-width:809px){
+  .h-xl{font-size:35px;line-height:36.75px;letter-spacing:-1.4px}
+  .h-svc{font-size:50px;line-height:50px;letter-spacing:-2px}
+  .h-card{font-size:25px;line-height:27.5px;letter-spacing:-1px}
+  .h-30{font-size:20px;line-height:26px;letter-spacing:-.8px}
+  .t-15{font-size:14px;line-height:21px;letter-spacing:-.42px}
+  .t-20{font-size:17px;line-height:22.95px;letter-spacing:-.51px}
+  .nav{top:20px;left:20px;right:20px;justify-content:space-between;padding:0 13px 0 17px}
+  .nav a.l{display:none}
+  .ham{display:grid;place-items:center;width:34px;height:34px;border-radius:30px;background:var(--cream)}
+  .ham span{display:block;width:14px;height:1.6px;background:var(--ink);box-shadow:0 -4.5px 0 var(--ink),0 4.5px 0 var(--ink)}
+  .book{display:none}
+  .intro-wrap,.blur-wrap{padding:10px}
+  .inside{padding:120px 30px 20px;justify-content:flex-start;gap:50px}
+  .sub{margin-top:18px}
+  .btns{margin-top:30px}
+  .bottom{flex-direction:column;align-items:stretch;gap:30px}
+  .ticker{width:100%}
+  .case{width:100%;height:auto;flex-direction:column}
+  .case .ph{width:100%;height:210px}
+  .problem{padding:0 20px}
+  .cmp-inner{padding:0 20px}
+  .cmp-sticky{height:auto;position:relative;flex-direction:column;gap:30px}
+  .cmp-text{position:relative;top:auto;left:auto;transform:none}
+  .cmp-cards{height:auto}
+  .comp{width:100%;height:auto;flex-direction:column;gap:20px}
+  .cc{position:relative;left:auto;top:auto;margin:0;width:100%;height:auto;padding:30px;transform:none!important}
+  .cc .in{gap:80px;opacity:1!important}
+  .trig,.stopper{display:none}
+  .services{padding:60px 0}
+  .svc-inner{padding:0 20px;gap:30px}
+  .bar{position:relative;top:auto;gap:30px}
+  .wrap{position:relative;height:auto;padding:0}
+  .card{height:auto;flex-direction:column}
+  .card .panel{padding:30px 20px}
+  .card .right{height:420px;flex:none;order:-1}
+  .hero h1{max-width:310px}
+  .hero{height:994px} /* measured: live phone Hero is 994px tall at 390x844 (974px frame + 10px inset each side), so Problem Intro starts at doc y 994, not 100vh [m 2026-10-14 probe/mlayout.mjs] */
+  .card .offer{margin-top:40px}
+  .nav{flex-wrap:wrap;height:auto;min-height:60px;border-radius:30px;align-content:flex-start;overflow:hidden;max-height:60px;transition:max-height .45s cubic-bezier(.4,0,.2,1)}
+  .nav .logo{height:60px;margin:0}
+  .ham{border:0;cursor:pointer;margin:13px 0}
+  .nav.open{max-height:460px}
+  .nav.open .ham span{background:transparent;box-shadow:none;position:relative}
+  .nav.open .ham span:before,.nav.open .ham span:after{content:"";position:absolute;left:0;top:0;width:14px;height:1.6px;background:var(--ink);transform:rotate(45deg)}
+  .nav.open .ham span:after{transform:rotate(-45deg)}
+  .menu{display:flex;flex-direction:column;gap:18px;width:100%;padding:20px 3px 24px}
+  .menu a{font-size:20px;font-weight:600;letter-spacing:-.6px;color:var(--ink);text-decoration:none}
+  .menu a.c{margin-top:8px;background:var(--green);color:var(--off);border-radius:40px;padding:10px 16px;font-size:15px;text-align:center}
+  .sub{max-width:300px}
+  .btns{gap:16px;flex-wrap:wrap}
+  .chart .lgs{grid-template-columns:1fr;border-radius:26px}
+  .chart .lgs div{height:120px}.chart .lgs img{max-height:84px}
+  .card .right{height:460px}
+  .tchip{display:block;left:10px;right:10px;width:auto;padding:16px}
+  .tchip p{font-size:14px;line-height:20px}
+  .team{padding:10px}
+  .team .blk{padding:60px 20px 20px;border-radius:30px}
+  .team .rows{grid-template-columns:1fr;margin-top:30px}
+  .team .row{gap:14px;padding:16px 0}
+  .team .row img{width:56px;height:56px}
+  .team .hire{flex-direction:column;margin-top:30px}
+  .team .hire .ph{flex:none;height:240px;min-height:0}
+  .team .hire .tx{padding:24px 20px}
+  .ins{padding:60px 0}
+  .ins-inner{grid-template-columns:1fr;padding:0 20px;gap:30px}
+  .ins .lft{position:relative;top:auto;min-height:0}
+  .ins .grid{grid-template-columns:1fr}
+  .ins figure{height:420px}
+  .cta{padding:10px}
+  .cta .stats{flex-direction:column;font-size:30px;line-height:34px;letter-spacing:-1.2px}
+  .fcard .word{font-size:34px;padding:0 20px}
+  .fcard .em{width:100%;max-width:300px}
+  .cta .box{flex-direction:column;padding:30px 20px;min-height:0;height:auto;gap:30px}
+  .cta h2{font-size:35px;line-height:36.75px}
+  .cta .box{height:auto}
+  .bar p.d{font-size:20px;line-height:26px;letter-spacing:-.8px}
+  .cta .form{width:100%}
+  .cta .stats{position:relative;right:auto;bottom:auto;gap:24px}
+  .circle{display:none}
+  footer{padding:10px}
+  .fcard{padding-top:60px;min-height:0;transform:none!important}
+  .fcard .top{grid-template-columns:1fr;gap:30px;padding:0 20px}
+}
+</style>
+</head>
+<body>
+<div id="main">
+<nav class="nav t-15" id="nav">
+  <a class="logo" href="#top">Essential Air Systems</a>
+  <a class="l" href="#services">Services</a><a class="l" href="#systems">Systems</a><a class="l" href="#gallery">Gallery</a><a class="l" href="#about">About</a>
+  <button class="ham" id="ham" aria-label="Menu" aria-expanded="false"><span></span></button>
+  <div class="menu" id="menu">
+    <a href="#services">Services</a><a href="#systems">Systems</a><a href="#gallery">Gallery</a><a href="#about">About</a>
+    <a class="c" href="tel:+12039811555">Call 203-981-1555</a>
+  </div>
+</nav>
+
+<section class="scroll-sec" id="top">
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="intro-wrap"><div class="intro-frame"><div class="intro-img" role="img" aria-label="Two Bryant condensers installed beside a white shingle house"></div><div class="intro-dark"></div></div></div>
+      <div class="blur-wrap"><div class="blur-bg"></div></div>
+    </div>
+    <div class="inside" id="inside">
+      <a class="book t-15" href="#book">Book a visit<i></i><img src="../../preview-media/logo-eas.png" alt=""></a>
+      <div>
+        <h1 class="h-xl" data-split="appear">Heating and cooling for Connecticut homes and businesses.</h1>
+        <p class="sub t-20"><span class="ln" style="transition-delay:1.25s">Where comfort meets quality.</span><span class="ln" style="transition-delay:1.35s">Essential Air Systems, Trumbull, CT.</span></p>
+        <div class="btns">
+          <a class="btn-g t-15 pop" style="transition-delay:1.5s" href="tel:+12039811555">Call 203-981-1555<i></i></a>
+          <a class="lnk t-15 pop" style="transition-delay:1.55s" href="#book">Book a visit <b>&rarr;</b></a>
+        </div>
+      </div>
+      <div class="bottom">
+        <div class="proof pop" style="transition-delay:1.6s">
+          <div class="place"><i></i><div class="t-13">Based in Trumbull, CT</div></div>
+          <p class="hrs t-20">Mon&ndash;Fri 8:30 am &ndash; 4:00 pm</p>
+        </div>
+        <a class="case pop" style="transition-delay:1.5s" href="#book">
+          <div class="ph" role="img" aria-label="Attic air handler installation"></div>
+          <div class="tx"><div><span class="chip-d">Free evaluation</span><p class="t-13" style="margin-top:12px">We provide free consultation and recommend the HVAC system that works best for you.</p></div>
+            <div class="num"><b>Free</b><span class="t-13" style="color:var(--gray)">evaluation and<br>estimates</span></div></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="problem" id="problem">
+    <h2 class="statement h-xl" id="statement" data-split="scrub">Your comfort partner. Your comfort is our commitment.</h2>
+  </section>
+  <div class="scroll-space"></div>
+
+  <section class="cmp" id="cmp">
+    <div class="cmp-inner">
+      <div class="cmp-sticky">
+        <div class="cmp-text"><div class="head" id="cmpHead">
+          <h2 class="h-xl" id="w1">How it works <span class="g">when</span></h2>
+          <h2 class="h-xl g" id="w2">you call us.</h2>
+        </div></div>
+        <div class="cmp-cards" id="cmpCards">
+          <div class="comp" id="comp">
+            <div class="cc before"><div class="in">
+              <div><div class="lab">The process</div><div class="lg">Three steps</div><h3 class="h-card">Evaluation first, then the system your home needs.</h3></div>
+              <ul><li><i>1</i>We start with an evaluation and guide you to the most convenient option.</li><li><i>2</i>Timely maintenance and repairs, so your home stays comfortable year-round.</li><li><i>3</i>Prompt response to service calls.</li></ul>
+            </div></div>
+            <div class="cc after"><div class="in">
+              <div><div class="lab">The offer</div><div class="lg">Essential Air Systems</div><h3 class="h-card">Free evaluation. Free estimates.</h3><a class="go t-15" href="#book">Book a visit</a></div>
+              <ul><li><i>&#10003;</i>Free consultation.</li><li><i>&#10003;</i>We recommend the HVAC system that works best for you.</li><li><i>&#10003;</i>Home and commercial heating and cooling in Connecticut.</li></ul>
+            </div></div>
+          </div>
+        </div>
+      </div>
+      <div class="trig" id="trig1"></div><div class="trig" id="trig2"></div><div class="stopper"></div>
+    </div>
+  </section>
+</section>
+
+<section class="services" id="services">
+  <div class="svc-inner">
+    <h2 class="h-svc">Services.</h2>
+    <div class="svc-stick">
+      <div class="bar" id="bar">
+        <div><p class="d t-20">Essential Air Systems specializes in providing<span> reliable heating and cooling solutions</span> for your home or business in Connecticut.</p></div>
+        <div class="chart">
+          <div class="lgs">
+            <div><img src="../../preview-media/partner-bryant.png" alt="Bryant Heating &amp; Cooling Systems"></div>
+            <div><img src="../../preview-media/partner-plimpton-hills.jpg" alt="Plimpton &amp; Hills"></div>
+            <div><img src="../../preview-media/partner-homans.png" alt="Homans Associates"></div>
+          </div>
+          <div class="cap">Trusted by recognized HVAC equipment providers</div>
+        </div>
+      </div>
+      <div class="cards" id="cards"></div>
+    </div>
+  </div>
+</section>
+
+<section class="team" id="systems">
+  <div class="blk">
+    <h2 class="h-xl">The systems we install and look after.</h2>
+    <div class="rows">
+      <div class="row rv"><img loading="lazy" src="../../preview-media/outdoor-condensers-trio.jpg" alt="Three outdoor condensing units"><div><h3 class="h-30">A/C systems</h3><small>Air handlers, condensing units, high efficiency</small></div><span class="t-13">01</span></div>
+      <div class="row rv"><img loading="lazy" src="../../preview-media/bryant-furnace-b.jpg" alt="Bryant gas furnace"><div><h3 class="h-30">Gas furnaces</h3><small>Furnace and AC coil, forced air</small></div><span class="t-13">02</span></div>
+      <div class="row rv"><img loading="lazy" src="../../preview-media/oil-boiler.jpg" alt="Boiler with copper piping"><div><h3 class="h-30">Boilers</h3><small>Oil or gas, hydronic</small></div><span class="t-13">03</span></div>
+      <div class="row rv"><img loading="lazy" src="../../preview-media/outdoor-mini-split-heat-pumps.jpg" style="object-position:85% 50%" alt="Outdoor heat pump unit"><div><h3 class="h-30">Heat pumps</h3><small>Heating and cooling from one system</small></div><span class="t-13">04</span></div>
+      <div class="row rv"><img loading="lazy" src="../../preview-media/attic-unit-close-a.jpg" alt="Attic air handler"><div><h3 class="h-30">Hydro air</h3><small>Installed, maintained and repaired</small></div><span class="t-13">05</span></div>
+      <div class="row rv"><img loading="lazy" src="../../preview-media/outdoor-mini-split-heat-pumps.jpg" style="object-position:15% 50%" alt="Outdoor mini split unit"><div><h3 class="h-30">Ductless mini splits</h3><small>Installed, maintained and repaired</small></div><span class="t-13">06</span></div>
+    </div>
+    <div class="hire rv">
+      <div class="ph"><img loading="lazy" src="../../preview-media/boiler-room-gas-boiler.jpg" alt="Gas boiler room with copper piping"></div>
+      <div class="tx"><div><h3 class="h-card">Not sure which system fits?</h3><p class="t-17">We provide free consultation and recommend the HVAC system that works best for you.</p></div>
+        <a class="btn-g t-15" href="#book">Book a free evaluation<i></i></a></div>
+    </div>
+  </div>
+</section>
+
+<section class="ins" id="gallery">
+  <div class="ins-inner">
+    <div class="lft"><div><h2 class="h-xl">Gallery.</h2><p class="t-17">Recent heating and cooling installations by Essential Air Systems.</p></div>
+      <a class="btn-g t-15" href="tel:+12039811555">Call 203-981-1555<i></i></a></div>
+    <div class="grid">
+      <figure class="rv"><img loading="lazy" src="../../preview-media/outdoor-condensers-trio.jpg" style="object-position:30% 50%" alt="Three condensing units beside a blue house"><figcaption class="t-17">Outdoor condensing units</figcaption></figure>
+      <figure class="rv"><img loading="lazy" src="../../preview-media/attic-air-handler-ducts.jpg" alt="Attic air handler with insulated ducts"><figcaption class="t-17">Attic air handler and ductwork</figcaption></figure>
+      <figure class="rv"><img loading="lazy" src="../../preview-media/furnace-room-wide.jpg" alt="Mechanical room with air handler and ductwork"><figcaption class="t-17">Mechanical room</figcaption></figure>
+      <figure class="rv"><img loading="lazy" src="../../preview-media/bryant-furnace-a.jpg" alt="Bryant furnace installation"><figcaption class="t-17">Bryant furnace</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="book">
+  <div class="box">
+    <div style="position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:30px">
+      <h2 class="h-xl">Book your<br>free<br>evaluation.</h2>
+      <p class="t-20" style="max-width:420px">Mon&ndash;Fri 8:30 am &ndash; 4:00 pm<br>Trumbull, CT<br><a href="mailto:theoffice@essentialairsystems.net" style="color:inherit">theoffice@essentialairsystems.net</a></p>
+    </div>
+    <form class="form" onsubmit="return false" novalidate><div class="t-17">Free evaluation. Free estimates. <span style="opacity:.8">Tell us what you need and how to reach you.</span></div>
+      <label>Name<input type="text" name="name" autocomplete="name"></label>
+      <label>Phone<input type="tel" name="phone" autocomplete="tel"></label>
+      <label>What you need<textarea name="need"></textarea></label>
+      <div style="display:flex;justify-content:flex-end"><button type="button">Request a visit</button></div></form>
+    <div class="stats"><a href="tel:+12039811555"><small>Technical support</small>203-981-1555</a><a href="tel:+12036673368"><small>Office and billing</small>203-667-3368</a></div>
+  </div>
+</section>
+
+<footer id="footer">
+  <div class="circle" id="circle"></div>
+  <div class="fcard" id="fcard">
+    <div class="top" id="about">
+      <div><img class="flogo" src="../../preview-media/logo-eas.png" alt="Essential Air Systems logo">
+        <p class="t-13" style="color:var(--gray);margin-top:12px">Trumbull, CT</p><h3>Free evaluation.<br>Free estimates.</h3><a class="em" href="#book">Tell us what you need<b>Book a visit</b></a>
+        <p class="t-13" style="margin-top:60px;color:var(--gray)">Hours</p><p class="t-15" style="margin-top:10px">Mon&ndash;Fri 8:30 am &ndash; 4:00 pm</p></div>
+      <div><p class="t-20" style="max-width:480px">Essential Air Systems specializes in providing reliable heating and cooling solutions. <span class="g">Our experienced team is dedicated to ensuring the comfort of your home or business in Connecticut.</span></p>
+        <p class="t-13" style="margin-top:40px;color:var(--gray)">Technical support</p><p class="t-20" style="margin-top:6px"><a href="tel:+12039811555">203-981-1555</a></p>
+        <p class="t-13" style="margin-top:20px;color:var(--gray)">Office and billing</p><p class="t-20" style="margin-top:6px"><a href="tel:+12036673368">203-667-3368</a></p>
+        <p class="t-13" style="margin-top:20px;color:var(--gray)">Email</p><p class="t-20" style="margin-top:6px;overflow-wrap:anywhere"><a href="mailto:theoffice@essentialairsystems.net">theoffice@essentialairsystems.net</a></p>
+        <p class="t-13" style="margin-top:50px;color:var(--gray)">Navigation</p>
+        <nav style="margin-top:10px"><a href="#services">&bull; Services</a><a href="#systems">&bull; Systems</a><a href="#gallery">&bull; Gallery</a><a href="#about">&bull; About</a></nav></div>
+    </div>
+    <div class="word" id="word"><span>Essential Air Systems</span></div>
+  </div>
+</footer>
+</div>
+
+<script>
+(() => {
+  const TEL = 'tel:+12039811555', M = '../../preview-media/';
+  // [name, description (verbatim from the company site), offer title, chips, photo, alt, cta label, cta href, review, reviewer]
+  const SVC = [
+    ['Evaluations','We provide free consultation and recommend the HVAC system that works best for you.','What you get',['Free evaluation','Free estimates','Free consultation'],'attic-air-handler-wide.jpg','Attic air handler installed under timber rafters','Book a visit','#book'],
+    ['Installation & Replacement','Our installation service ensures that your HVAC system is set up for maximum efficiency and performance.','Systems we install',['A/C systems','Gas furnaces','Boilers, oil or gas','Heat pumps','Hydro air','Ductless mini splits'],'bryant-furnace-a.jpg','Bryant furnace installation','Book a visit','#book','“I’ve been using Essential Air Systems for 3 years now. They are a rock solid team. They installed my new unit and have been servicing it ever since. Highly recommended.”','Patrick Robertson'],
+    ['Maintenance & Repairs','We provide timely maintenance to prevent unexpected breakdowns and extend the lifespan of your system.','For homes and businesses',['Timely maintenance','Repairs','Comfortable year-round'],'furnace-air-handler-basement.jpg','Basement furnace and air handler','Book a visit','#book','“Ricky was a pleasure to work with. Easy communication, timely and thorough service, fair pricing. I would absolutely hire him and his team again. They fixed my air conditioning after multiple failed attempts by a different technician.”','Christine Meche'],
+    ['Service calls','Our team promptly responds to service calls, ensuring any HVAC issues are resolved quickly and efficiently.','Technical support',['203-981-1555','Mon–Fri 8:30 am – 4:00 pm'],'boiler-room-gas-boiler.jpg','Gas boiler room with copper piping','Call 203-981-1555',TEL],
+    ['Emergency calls','We are available for emergency calls to ensure your comfort is maintained at all times.','Technical support',['203-981-1555'],'oil-boiler.jpg','Boiler with copper piping','Call 203-981-1555',TEL]
+  ];
+  const IC = '<svg viewBox="0 0 16 16" fill="none" stroke="#242424" stroke-width="1.3"><rect x="2" y="2" width="12" height="12" rx="3" stroke-dasharray="3 2"/><circle cx="8" cy="8" r="2"/></svg>';
+  const esc = t => t.replace(/&/g, '&amp;');
+  document.getElementById('cards').innerHTML = SVC.map((s, i) => `
+    <div class="wrap" style="z-index:${i + 1}"><div class="card">
+      <div class="left"><div class="panel">
+        <div><div class="top"><span class="pill">${IC}Heating and cooling</span><span class="t-20">0${i + 1}</span></div>
+          <h3 class="h-30">${esc(s[0])}</h3><p class="ds">${s[1]}</p></div>
+        <div class="offer"><h4>${s[2]}</h4><div>${s[3].map(t => `<span>${esc(t)}</span>`).join('')}</div></div>
+      </div><a class="gs" href="${s[7]}">${s[6]}</a></div>
+      <div class="right"><img class="im" loading="lazy" src="${M + s[4]}" alt="${s[5]}"><div class="dk"></div>
+        ${s[8] ? `<div class="tchip"><p>${s[8]}</p><div class="who"><div>${s[9]}<small>Customer review</small></div></div></div>` : ''}
+      </div></div></div>`).join('');
+
+  // phone menu
+  const navEl = document.getElementById('nav'), ham = document.getElementById('ham');
+  ham.addEventListener('click', () => ham.setAttribute('aria-expanded', navEl.classList.toggle('open')));
+  document.querySelectorAll('#menu a').forEach(a => a.addEventListener('click', () => { navEl.classList.remove('open'); ham.setAttribute('aria-expanded', false); }));
+  // list / card appear family (in view, once)
+  const rvIO = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); rvIO.unobserve(e.target); } }), { threshold: 0.2 });
+  document.querySelectorAll('.rv').forEach(r => rvIO.observe(r));
+  // footer wordmark: fit to width (the reference wordmark is fit-to-width text)
+  const word = document.getElementById('word'), fitWord = () => { const sp = word.firstElementChild; word.style.fontSize = '100px'; const cs = getComputedStyle(word), avail = word.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight); word.style.fontSize = Math.floor(100 * avail / sp.offsetWidth) + 'px'; };
+  addEventListener('resize', fitWord); document.fonts.ready.then(fitWord); fitWord();
+
+  // split words
+  document.querySelectorAll('[data-split]').forEach(el => {
+    const words = el.textContent.trim().split(/\s+/);
+    el.innerHTML = words.map((w, i) => `<span class="w">${w}</span>${i < words.length - 1 ? ' ' : ''}`).join('');
+    if (el.dataset.split === 'appear') el.querySelectorAll('.w').forEach((w, i) => w.style.transitionDelay = (0.95 + i * 0.02 + 0.02) + 's');
+  });
+
+  const $ = s => document.querySelector(s);
+  const hero = $('#hero'), inside = $('#inside'), problem = $('#problem'), statementWords = [...document.querySelectorAll('#statement .w')];
+  const head = $('#cmpHead'), w1 = $('#w1'), w2 = $('#w2'), cmpCards = $('#cmpCards'), comp = $('#comp'), trig1 = $('#trig1'), trig2 = $('#trig2');
+  const cardsEl = $('#cards'), bar = $('#bar'), wraps = [...document.querySelectorAll('.wrap')], ims = [...document.querySelectorAll('.card .im')];
+  const cta = $('#book'), footer = $('#footer'), circle = $('#circle'), fcard = $('#fcard');
+  const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+  const circInOut = t => t < .5 ? (1 - Math.sqrt(1 - 4 * t * t)) / 2 : (Math.sqrt(1 - Math.pow(-2 * t + 2, 2)) + 1) / 2;
+  const phone = () => innerWidth < 810;
+
+  // load intro
+  // intro plays once fonts + window are loaded (Framer starts it on hydration/mount) 
+  const go = () => requestAnimationFrame(() => requestAnimationFrame(() => document.body.classList.add('ready')));
+  const heroImg = new Image(); heroImg.src = '../../preview-media/outdoor-condensers-pair.jpg';
+  Promise.all([document.fonts.ready, new Promise(r => { if (heroImg.complete) r(); else { heroImg.onload = heroImg.onerror = r; } })]).then(go);
+  setTimeout(go, 4000);
+
+  // headline "In View" spring (stiffness 358, damping 100, mass 1 => overdamped) [m]; simulated
+  let headState = { p: 0, v: 0, target: 0 };
+  const headIO = new IntersectionObserver(es => es.forEach(e => { headState.target = e.intersectionRatio >= 0.99 ? 1 : (e.isIntersecting ? headState.target : 0); }), { threshold: [0, 0.99] });
+  headIO.observe(head.parentElement); // observe the untransformed wrapper
+
+  // testimonial chips appear at 50% in view
+  const chipIO = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('in', e.isIntersecting)), { threshold: 0.5 });
+  document.querySelectorAll('.tchip').forEach(c => chipIO.observe(c));
+
+  let last = performance.now();
+  function frame(now) {
+    const dt = Math.min(0.05, (now - last) / 1000); last = now;
+    const vh = innerHeight, y = scrollY, ph = phone();
+
+    // 1) hero sticky scale: Framer onScrollTarget(ref=Problem Intro, threshold .5) => p=(0.5vh - introTop)/vh, scale 1->1.8 (phone 1->1.2) [m]
+    const it = problem.getBoundingClientRect().top;
+    const hp = clamp((0.5 * vh - it) / vh);
+    hero.style.transform = `scale(${1 + (ph ? 0.2 : 0.8) * hp})`;
+    // inner content parallax: speed 275 => translateY(-1.75*y) (phone speed 175 => -0.75*y) [m]
+    inside.style.transform = `translateY(${-(ph ? 0.75 : 1.75) * Math.min(y, vh * 3)}px)`;
+    // Hero BG Scroll variant when Problem Intro >= 50% visible [m]
+    document.body.classList.toggle('blur-on', it <= 0.5 * vh);
+
+    // 2) statement scrub = Revelo code component (GSAP SplitText words + ScrollTrigger scrub) [m, live source re-read 2026-10-14]:
+    //    words {duration .36, stagger {amount .558, from start}, ease circ.inOut}; timeline length .558+.36 = .918;
+    //    ScrollTrigger start "top center", end "bottom center" of the 100vh Problem Intro (phone viewport "top") => scrub length 1vh.
+    //    => word i runs from (i*.558/(n-1))/.918 to that +.36/.918 of the scrub (0.076vh apart, 0.392vh long; the visible 10-90% opacity
+    //    span under circ.inOut is ~0.22vh, which is what the probe measured).
+    const pTop = hero.offsetHeight /* natural top of the sticky Problem Intro (offsetTop of a stuck sticky element moves) */, start = ph ? pTop : pTop - 0.5 * vh, P = clamp((y - start) / problem.offsetHeight), n = statementWords.length, T = 0.558 + 0.36;
+    statementWords.forEach((w, i) => {
+      const t = circInOut(clamp((P * T - i * 0.558 / Math.max(1, n - 1)) / 0.36));
+      w.style.opacity = t; w.style.filter = `blur(${5 - 5 * t}px)`;
+      w.style.transform = `scale(${0.9 + 0.1 * t}) translateY(${2 * t}px)`;
+    });
+
+    // 3) comparison headline spring (opacity 0 / scale 1.1 / y -300 -> rest)
+    const k = 358, c = 100, a = -k * (headState.p - headState.target) - c * headState.v;
+    headState.v += a * dt; headState.p += headState.v * dt;
+    const hpp = ph ? 1 : clamp(headState.p, 0, 1.2);
+    head.style.opacity = clamp(hpp); head.style.transform = `translateY(${-300 * (1 - hpp)}px) scale(${1.1 - 0.1 * hpp})`;
+
+    if (!ph) {
+      // split words + cards: onScrollTarget(ref=Cards Trigger 1, threshold 1) => p=(vh - trig1Top)/vh [m]
+      const p1 = clamp((vh - trig1.getBoundingClientRect().top) / vh);
+      w1.style.transform = `perspective(1200px) translateX(${-2000 * p1}px) scale(${1 + 0.5 * p1}) rotateY(${-60 * p1}deg)`;
+      w2.style.transform = `perspective(1200px) translateX(${2000 * p1}px) scale(${1 + 0.5 * p1}) rotateY(${60 * p1}deg)`;
+      w1.style.opacity = w2.style.opacity = 1 - p1;
+      cmpCards.style.opacity = p1; cmpCards.style.transform = `scale(${0.7 + 0.3 * p1})`;
+      // variant Show when Cards Trigger 2 is 50% in view [m]
+      comp.classList.toggle('show', trig2.getBoundingClientRect().top <= 0.5 * vh);
+
+      // 4) services: bar graph opacity 1->0 & scale 1->.9 as cards arrive [m range]
+      const cardsTop = cardsEl.getBoundingClientRect().top; // non-sticky list container = natural top of card 1
+      const bp = clamp((0.573 * vh - cardsTop) / vh);
+      bar.style.opacity = 1 - bp; bar.style.transform = `scale(${1 - 0.1 * bp})`;
+    } else { w1.style.cssText = w2.style.cssText = ''; cmpCards.style.cssText = ''; comp.classList.add('show'); bar.style.cssText = ''; }
+
+    // card images: rotate -5 scale 1.3 x30 y30 -> rest; p=(0.5vh - wrapTop)/vh [m]
+    wraps.forEach((wr, i) => {
+      const p = ph ? 1 : clamp((0.5 * vh - wr.getBoundingClientRect().top) / vh);
+      ims[i].style.transform = `translate(${30 - 30 * p}px,${30 - 30 * p}px) rotate(${-5 + 5 * p}deg) scale(${1.3 - 0.3 * p})`;
+    });
+
+    // 5) footer reveal: circle scale 1->10, footer card .85->1, CTA scale 1->.8 & y 0->500; p=(vh - footerTop)/footerHeight [m]
+    if (!ph) {
+      const fr = footer.getBoundingClientRect();
+      const fp = clamp((vh - fr.top) / fr.height);
+      circle.style.transform = `scale(${1 + 9 * fp})`;
+      fcard.style.transform = `scale(${0.85 + 0.15 * fp})`;
+      cta.style.transform = `translateY(${500 * fp}px) scale(${1 - 0.2 * fp})`;
+    } else { circle.style.transform = fcard.style.transform = cta.style.transform = ''; }
+
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+
+})();
+</script>
+</body>
+</html>

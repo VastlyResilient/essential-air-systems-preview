@@ -1,0 +1,785 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Essential Air Systems | Heating and cooling in Trumbull, CT</title>
+<meta name="description" content="Essential Air Systems: heating and cooling for Connecticut homes and businesses. Based in Trumbull, CT. Free evaluation and free estimates. Call 203-981-1555.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#000; --white:#fff; --muted:#777; --ink2:#111;
+  --line:rgba(0,0,0,.1);
+  --m:64px;
+  --col:calc((100vw - 2*var(--m) - 3*64px)/4);
+  --g:64px;
+  --ease-io:cubic-bezier(.44,0,.56,1);
+  --font:"Albert Sans",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;scroll-behavior:auto}
+body{background:#fff;color:#000;font-family:var(--font);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
+body.loading{overflow:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+img,video{display:block}
+.label{font-size:18px;font-weight:700;line-height:1.6;text-transform:uppercase}
+.body{font-size:18px;font-weight:400;line-height:1.6}
+
+/* ---------- header: white + difference blend ---------- */
+.hdr-logo,.hdr-menu{position:fixed;top:64px;z-index:40;mix-blend-mode:difference;color:#fff;opacity:0;transform:translateY(30px)}
+.hdr-logo,.hero-logo{font-size:18px;font-weight:700;text-transform:uppercase;line-height:22px;white-space:nowrap}
+.hdr-logo{left:var(--m)}
+.hdr-menu{right:var(--m);font-size:18px;font-weight:700;text-transform:uppercase;line-height:22px;cursor:pointer;overflow:hidden;height:22px;background:none;border:0;text-align:right}
+.hdr-menu span{display:block;transition:transform .45s cubic-bezier(.44,0,.56,1)}
+.hdr-menu:hover span{transform:translateY(-22px)}
+.hdr-menu .t-close{display:none}
+body.menu-open .hdr-menu .t-menu{display:none}
+body.menu-open .hdr-menu .t-close{display:block}
+body.ready .hdr-menu{opacity:1;transform:none;transition:opacity .6s ease, transform 1s var(--ease-io)}
+body.ready.past .hdr-logo{opacity:1;transform:none;transition:opacity .35s ease, transform .6s var(--ease-io)}
+body:not(.past) .hdr-menu{mix-blend-mode:normal}
+.hero-logo{position:absolute;z-index:3;left:var(--m);top:64px;color:#fff}
+
+/* ---------- menu drawer ---------- */
+.dim{position:fixed;inset:0;z-index:34;background:rgba(0,0,0,.55);opacity:0;pointer-events:none;transition:opacity .5s ease}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:475px;max-width:100%;z-index:35;background:#000;color:#fff;transform:translateX(100%);visibility:hidden;transition:transform .5s cubic-bezier(.76,0,.24,1),visibility 0s .5s;padding:64px var(--m) 64px 48px;display:flex;flex-direction:column;justify-content:flex-end;overflow-y:auto}
+.drawer .plus{position:absolute;left:48px;top:62px;color:#fff}
+.drawer nav a{display:block;font-size:64px;font-weight:500;line-height:1.2;letter-spacing:-.05em}
+.drawer .d-call{margin-top:40px;color:#fff}
+.drawer .d-call span{display:block;color:var(--muted)}
+body.menu-open .dim{opacity:1;pointer-events:auto}
+body.menu-open .drawer{transform:none;visibility:visible;transition:transform .5s cubic-bezier(.76,0,.24,1),visibility 0s 0s}
+
+/* ---------- cursor ---------- */
+.cur{position:fixed;left:0;top:0;z-index:60;pointer-events:none}
+body.cur-dark .cur-dot{background:#fff}
+.cur-dot{position:absolute;left:-10px;top:-10px;width:20px;height:20px;border-radius:999px;background:#000;transition:transform .3s, opacity .3s, background-color .2s}
+.cur-lab{position:absolute;left:12px;top:-14px;color:#fff;font-size:18px;font-weight:700;letter-spacing:0;text-transform:uppercase;white-space:nowrap;padding:0 12px;line-height:28px;opacity:0;transition:opacity .3s}
+.cur-lab:before,.cur-lab:after{content:"";position:absolute;width:8px;height:8px;border:2px solid #fff}
+.cur-lab:before{left:0;top:-4px;border-right:0;border-bottom:0}
+.cur-lab:after{right:0;bottom:-4px;border-left:0;border-top:0}
+body.hero-on.on-hero .cur-dot{transform:scale(0);opacity:0}
+body.hero-on.on-hero .cur-lab{opacity:1}
+@media (hover:none){.cur{display:none}}
+
+/* ---------- preloader (time-based) ---------- */
+.loader{position:fixed;inset:0;z-index:30;pointer-events:none}
+.loader .bg{position:absolute;inset:0;background:#fff}
+.card{position:absolute;left:50%;top:0;will-change:transform}
+.card img{width:100%;height:100%;object-fit:cover}
+.c1{width:432px;height:270px;margin-left:-216px;top:258px}
+.c2{width:490px;height:306px;margin-left:-245px;top:262px}
+.c3wrap{position:absolute;inset:0;will-change:transform}
+.c3{position:absolute;inset:0;transform:scale(.4);transform-origin:50% 50%;will-change:transform}
+.c3 img{width:100%;height:100%;object-fit:cover}
+
+/* ---------- hero ---------- */
+.hero{position:relative;height:100vh;height:100svh;z-index:0;overflow:hidden}
+.hero-in{position:absolute;inset:0;will-change:transform}
+.slides{position:absolute;inset:0;display:flex;transition:transform 1s cubic-bezier(.16,1,.3,1)}
+.slide{position:relative;flex:0 0 100%;height:100%;overflow:hidden}
+.slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+/* photographic grade so the white type reads on the bright siding (whole frame, not a panel) */
+.slide:after,.c3:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.42) 0%,rgba(0,0,0,.16) 26%,rgba(0,0,0,.2) 50%,rgba(0,0,0,.62) 100%)}
+.slide-link{position:absolute;inset:0;z-index:1}
+.slide .meta{position:absolute;z-index:2;right:var(--m);bottom:261px;color:#fff;text-align:right;pointer-events:none}
+.meta .cnt{display:flex;align-items:center;gap:16px;justify-content:flex-end}
+.meta .cnt i{display:block;width:40px;height:1px;background:#fff}
+.meta .name{margin-top:24px}
+.hero-ui{opacity:0}
+body.hero-on .hero-ui{opacity:1;transition:opacity .5s ease}
+.wordmark{position:absolute;z-index:2;left:var(--m);bottom:64px;color:#fff;pointer-events:none}
+.wordmark .label{display:block;margin-bottom:28px}
+.wordmark h1{font-size:calc(96/1440*100vw);font-weight:500;line-height:.9;letter-spacing:-.05em;white-space:nowrap}
+.arrows{position:absolute;z-index:3;right:var(--m);bottom:64px;display:flex;gap:8px}
+.arrows button,.cta{height:64px;border:0;background:#fff;color:#000;cursor:pointer;display:grid;place-items:center}
+.arrows button{width:64px}
+.arrows svg{width:16px;height:16px}
+.cta{padding:0 28px;font-size:18px;font-weight:700;text-transform:uppercase;line-height:1;white-space:nowrap}
+.cta.dark{background:#000;color:#fff}
+.cta-m,.dots{display:none}
+
+/* ---------- main ---------- */
+main{position:relative;z-index:1;background:#fff}
+.sec{padding:192px var(--m) 0}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);column-gap:var(--g)}
+.plus{font-size:24px;line-height:1;font-weight:400}
+.span2{grid-column:2 / span 2}
+.h-intro{font-size:64px;font-weight:500;line-height:1.1;letter-spacing:-.05em}
+.h-intro .w{display:inline-block;white-space:nowrap}
+.h-intro .ch{display:inline-block;opacity:.001;transform:translateY(60px)}
+.h-intro.in .ch{opacity:1;transform:none;transition:transform .9s cubic-bezier(.22,1,.36,1),opacity .9s cubic-bezier(.22,1,.36,1)}
+.p-intro{margin-top:48px;max-width:624px}
+.brandmark{grid-column:4;grid-row:1;justify-self:end;width:100%;max-width:240px;height:auto;align-self:start}
+.counters{margin-top:120px;display:grid;grid-template-columns:repeat(2,var(--col));column-gap:var(--g);row-gap:64px;padding-bottom:120px}
+.counter{border-top:1px solid rgba(0,0,0,.3);padding-top:28px}
+.num{font-size:120px;font-weight:500;line-height:1;letter-spacing:-.04em;height:120px;overflow:hidden;display:flex}
+.digit{display:block;height:120px;overflow:hidden;margin-right:-.04em}
+.digit .col{display:block;transition:transform 1.6s cubic-bezier(.16,1,.3,1)}
+.digit .col span{display:block;height:120px}
+.counter .label{margin-top:4px}
+
+.frame{position:relative;height:720px;overflow:hidden;background:#e9e9e9}
+.frame>img{position:absolute;left:0;top:0;width:100%;height:1020px;object-fit:cover;will-change:transform}
+.frame.short{height:450px}
+.corner{position:absolute;color:#fff;font-size:22px;line-height:1;z-index:2}
+.corner.tl{left:24px;top:20px}.corner.tr{right:24px;top:20px}.corner.bl{left:24px;bottom:24px}.corner.br{right:24px;bottom:24px}
+.about-txt{padding:120px 0 0}
+.about-txt p+p{margin-top:28px}
+.biglink{display:inline-flex;gap:12px;align-items:center;margin-top:35.2px;font-size:64px;font-weight:500;letter-spacing:-.05em;line-height:1.2;border-bottom:1px solid #000;padding-bottom:4px}
+
+/* ---------- pinned stage + list (signature sequence) ---------- */
+.vwrap{position:relative;height:3416px;margin-top:192px}
+.vstage{position:sticky;top:0;height:100vh;overflow:hidden;z-index:1}
+.vbox{position:absolute;inset:0;transform:scale(.66);transform-origin:50% 50%;overflow:hidden;will-change:transform;background:#222}
+.vbox .vmedia{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.2);will-change:transform;filter:brightness(.58)}
+.vlogo{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;color:#fff;font-size:calc(64/1440*100vw);font-weight:500;letter-spacing:-.05em;line-height:1.1}
+.vtext-spacer{position:absolute;left:0;right:0;top:0;height:100%;pointer-events:none;z-index:2}
+.vtext{position:sticky;top:0;height:100vh;margin-top:986px;display:flex;align-items:flex-end;padding:0 var(--m) 40px}
+.fit-m{display:none}
+.fit{color:#fff;font-weight:500;font-size:calc(100/1440*100vw);line-height:.9;letter-spacing:-.04em;white-space:nowrap;display:inline-block}
+.awards{position:relative;z-index:3;background:#fff;margin-top:-1166px;padding:197px var(--m) 0}
+.awards.plain{margin-top:0;padding:120px 0 0;z-index:auto}
+.aw-title{display:flex;align-items:flex-start;gap:16px}
+.aw-title h2{font-size:64px;font-weight:500;line-height:1.1;letter-spacing:-.05em}
+.aw-title .label{margin-top:4px}
+.rows{margin-top:64px}
+.row{display:grid;grid-template-columns:calc(2*var(--col) + var(--g)) 1fr auto;column-gap:var(--g);align-items:center;min-height:108.5px;position:relative;cursor:default}
+.row:after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:#000;opacity:.1;transition:opacity .3s}
+.row:hover:after{opacity:1}
+.row .yr{text-align:right}
+.row .th{display:none}
+.aw-img{position:fixed;left:0;top:0;width:224px;height:297px;pointer-events:none;z-index:20;opacity:0;transition:opacity .3s}
+.aw-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .25s}
+.aw-img img.on{opacity:1}
+
+/* ---------- services ---------- */
+.services{padding:192px var(--m) 0}
+.services h2,.partners h2{font-size:120px;font-weight:500;line-height:.9;letter-spacing:-.06em}
+.services p.lead,.partners p.lead{margin-top:48px;max-width:624px}
+.svc-frame{margin:120px var(--m) 0}
+.acc{padding:96px var(--m) 0}
+.acc-row{position:relative}
+.acc-row:after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:#000;opacity:.1;transition:opacity .3s}
+.acc-row:hover:after{opacity:1}
+.acc-head{width:100%;background:none;border:0;cursor:pointer;text-align:left;display:grid;grid-template-columns:repeat(4,1fr);column-gap:var(--g);align-items:center;padding:28px 0}
+.acc-head h3{grid-column:2 / span 2;display:flex;justify-content:space-between;align-items:center;gap:24px;font-size:36px;font-weight:400;line-height:1.3;letter-spacing:-.04em}
+.acc-head h3 i{font-style:normal;font-size:28px;font-weight:400;letter-spacing:0;width:24px;text-align:center}
+.acc-head h3 i:before{content:"+"}
+.acc-row.open .acc-head h3 i:before{content:"\2212"}
+.acc-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}
+.acc-row.open .acc-body{grid-template-rows:1fr}
+.acc-body>div{overflow:hidden;display:grid;grid-template-columns:repeat(4,1fr);column-gap:var(--g)}
+.acc-body p{grid-column:2 / span 2;max-width:560px;padding:0 0 36px}
+
+/* ---------- partners ---------- */
+.partners{padding:192px var(--m) 0}
+.tiles{margin-top:96px;display:grid;grid-template-columns:repeat(4,1fr);column-gap:var(--g);row-gap:32px}
+.tile{position:relative;height:160px;display:grid;place-items:center;background:#fff}
+.tile img{max-width:72%;max-height:84px;object-fit:contain}
+.tile i{position:absolute;width:10px;height:10px;border:1px solid rgba(0,0,0,.14)}
+.tile i:nth-of-type(1){left:0;top:0;border-right:0;border-bottom:0}
+.tile i:nth-of-type(2){right:0;top:0;border-left:0;border-bottom:0}
+.tile i:nth-of-type(3){left:0;bottom:0;border-right:0;border-top:0}
+.tile i:nth-of-type(4){right:0;bottom:0;border-left:0;border-top:0}
+.tile-names{margin-top:64px}
+
+/* ---------- gallery (teaser frame + stacked frames) ---------- */
+.gallery{padding:192px var(--m) 0}
+.gal-txt{padding:64px 0 0}
+.gal-stack{margin-top:96px;display:grid;row-gap:64px}
+
+/* ---------- testimonials ---------- */
+.testi{position:relative;padding:192px 0 192px;overflow:hidden}
+.tick{position:absolute;left:0;top:312px;white-space:nowrap;font-size:120px;font-weight:500;line-height:.9;letter-spacing:-.06em;will-change:transform;z-index:0}
+.tview{position:relative;z-index:1;overflow:hidden}
+.tslides{display:flex;transition:transform 1s cubic-bezier(.16,1,.3,1)}
+.tslide{flex:0 0 100%;display:grid;grid-template-columns:repeat(4,1fr);column-gap:var(--g);padding:0 var(--m);align-items:end}
+.tq{grid-column:1 / span 2;padding-bottom:0;max-width:600px}
+.tq blockquote{font-size:36px;font-weight:400;line-height:1.3;letter-spacing:-.04em}
+.tq cite{display:block;margin-top:32px;font-style:normal;font-size:14px;line-height:1.6}
+.tport{grid-column:3;position:relative;height:772px;overflow:hidden;background:#ddd}
+.tport img{position:absolute;left:0;top:0;width:100%;height:130%;object-fit:cover;will-change:transform}
+.tarrows{position:absolute;z-index:2;right:var(--m);bottom:192px;display:flex;gap:8px}
+.tarrows button{width:64px;height:64px;border:0;background:#000;cursor:pointer;display:grid;place-items:center}
+.tarrows svg{width:16px;height:16px}
+
+/* ---------- footer ---------- */
+.foot-wrap{position:relative;background:#000}
+.footer{position:relative;color:#fff;background:#000;will-change:transform;padding:452px var(--m) 64px}
+.ghost-sticky{position:absolute;inset:0;pointer-events:none}
+.ghost-sticky .st{position:sticky;top:0;height:100vh}
+.ghost{position:absolute;left:var(--m);right:var(--m);top:253px;opacity:0;color:#fff;white-space:nowrap;font-weight:500;letter-spacing:-.05em;line-height:.9;font-size:calc(132/1440*100vw)}
+.ghost span{display:inline-block}
+.ft-inner{position:relative;z-index:1}
+.news h3{font-size:36px;font-weight:400;line-height:1.3;letter-spacing:-.04em;max-width:640px}
+.bookform{margin-top:40px;max-width:672px}
+.bookform label{display:block;border-bottom:1px solid #333;margin-top:16px}
+.bookform label span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.bookform input{display:block;width:100%;background:none;border:0;outline:0;color:#fff;font-family:var(--font);font-size:64px;font-weight:500;line-height:1.2;letter-spacing:-.02em;padding:0 0 12px;border-radius:0}
+.bookform input::placeholder{color:#777;opacity:1}
+.bookform label:focus-within{border-bottom-color:#fff}
+.bookform .send{margin-top:40px;background:none;border:0;border-bottom:1px solid #fff;color:#fff;cursor:pointer;font-size:36px;font-weight:500;line-height:1.2;letter-spacing:-.03em;padding-bottom:4px;display:inline-flex;gap:16px}
+.fine{font-size:14px;line-height:1.6;color:var(--muted);margin-top:24px;max-width:500px}
+.fine a{color:#fff}
+.sitemap{margin-top:200px;grid-column:2 / span 3;display:grid;grid-template-columns:calc(var(--col) + var(--g)) 1fr;position:relative;z-index:1}
+.sitemap .label{color:var(--muted)}
+.sm{margin-top:32px;font-size:36px;font-weight:500;line-height:1.2;letter-spacing:-.03em}
+.sm a{display:block;height:67px}
+.ct{margin-top:32px}
+.ct div{min-height:67px;margin-bottom:24px}
+.ct small{display:block;font-size:14px;line-height:1.6;color:var(--muted)}
+.ct a,.ct b{font-size:36px;font-weight:500;line-height:1.2;letter-spacing:-.03em;overflow-wrap:anywhere}
+.ft-bottom{display:flex;justify-content:space-between;color:var(--muted);margin-top:140px}
+.ft-bottom a{color:#fff}
+
+/* ---------- tablet: hero controls only ---------- */
+@media (max-width:1199.98px){
+  .arrows .nav-arrow{display:none}
+}
+
+/* ---------- mobile (<810) ---------- */
+@media (max-width:809.98px){
+  :root{--m:24px;--g:16px;--col:calc((100vw - 48px - 16px)/2)}
+  .hdr-logo,.hdr-menu{top:24px}
+  .hero-logo{top:24px}
+  .drawer{width:100%;padding:96px 24px 48px}
+  .drawer nav a{font-size:48px}
+  .c1{width:216px;height:135px;margin-left:-108px;top:300px}
+  .c2{width:245px;height:153px;margin-left:-122px;top:310px}
+  .hero-in{transform:none!important}
+  .slide img{object-position:62% 50%}
+  .slide:after,.c3:after{background:linear-gradient(180deg,rgba(0,0,0,.5) 0%,rgba(0,0,0,.42) 38%,rgba(0,0,0,.18) 60%,rgba(0,0,0,.6) 100%)}
+  .c3 img{object-position:62% 50%}
+  .wordmark{top:104px;bottom:auto;right:24px}
+  .wordmark .label{margin-bottom:20px;font-size:16px}
+  .wordmark h1{font-size:44px;white-space:normal;letter-spacing:-.04em;line-height:.95}
+  .wordmark h1 br{display:none}
+  .slide .meta{left:24px;right:24px;top:auto;bottom:176px;display:flex;justify-content:space-between;align-items:center}
+  .meta .name{margin:0}
+  .arrows{display:none}
+  .cta-m{display:flex;gap:8px;position:absolute;z-index:3;left:24px;right:24px;bottom:72px}
+  .cta-m .cta{flex:1 1 auto;padding:0 12px;font-size:17px}
+  .cta-m .cta.dark{flex:0 0 96px}
+  .dots{display:flex;gap:8px;position:absolute;z-index:3;left:50%;transform:translateX(-50%);bottom:28px}
+  .dots i{width:8px;height:8px;border-radius:9px;background:rgba(255,255,255,.4)}.dots i.on{background:#fff}
+  .sec{padding:120px 24px 0}
+  .grid{display:block}
+  .plus{display:none}
+  .brandmark{width:150px;margin:0 0 40px -6px}
+  .h-intro{font-size:40px;letter-spacing:-.03em}
+  .p-intro{margin-top:32px}
+  .counters{margin-top:64px;row-gap:40px;padding-bottom:64px}
+  .num,.digit,.digit .col span{font-size:88px;height:88px}
+  .frame{height:480px}
+  .frame>img{height:680px}
+  .frame.short{height:300px}.frame.short>img{height:500px}
+  .about-txt{padding:64px 0 0}
+  .biglink{font-size:40px;margin-top:64px;letter-spacing:-.03em}
+  .vwrap{height:auto;margin-top:120px}
+  .vstage{position:relative;height:100vh}
+  .vbox{transform:none!important}.vbox .vmedia{transform:none!important}.vlogo{display:none}
+  .vtext{position:absolute;inset:0;margin:0;height:100vh;padding:0 24px 48px}
+  .vtext-spacer{height:100vh}
+  .fit{line-height:.9}
+  .fit-d{display:none}.fit-m{display:inline}
+  .awards{margin-top:0;padding:96px 24px 0}
+  .awards.plain{padding:96px 0 0}
+  .rows{margin-top:48px}
+  .row{display:block;min-height:0;padding:32px 0 31px}.row>span{display:block}.row .body{margin-top:24px}.row .yr{margin-top:8px}
+  .rows.has-th .row{padding-right:112px;min-height:181px}
+  .row .th{display:block;position:absolute;right:0;top:32px;width:88px;height:117px;object-fit:cover}
+  .aw-title{justify-content:space-between}.aw-title h2{font-size:40px;letter-spacing:-.03em}
+  .row .yr{text-align:left}
+  .aw-img{display:none}
+  .services,.partners,.gallery{padding:120px 24px 0}
+  .services h2,.partners h2{font-size:64px}
+  .services p.lead,.partners p.lead{margin-top:32px}
+  .svc-frame{margin:64px 24px 0}
+  .acc{padding:48px 24px 0}
+  .acc-head{display:block;padding:24px 0}
+  .acc-head .label{display:block;margin-bottom:8px}
+  .acc-head h3{font-size:28px;letter-spacing:-.02em}
+  .acc-body>div{display:block}
+  .acc-body p{padding-bottom:28px}
+  .tiles{margin-top:56px;grid-template-columns:repeat(2,1fr);row-gap:16px}
+  .tile{height:120px}.tile img{max-height:56px;max-width:74%}
+  .tile-names{margin-top:40px}
+  .gal-txt{padding:40px 0 0}
+  .gal-stack{margin-top:56px;row-gap:24px}
+  .testi{padding:120px 0 120px}
+  .tick{font-size:64px;top:300px}
+  .tslide{display:flex;flex-direction:column;padding:0 24px}
+  .tport{order:-1}
+  .tport{width:58vw;height:calc(58vw*772/280);max-height:560px;margin:0 auto}
+  .tq{margin-top:48px}
+  .tq blockquote{font-size:28px;letter-spacing:-.02em}
+  .tarrows{position:relative;right:auto;bottom:auto;margin:40px 24px 0;justify-content:flex-end}
+  .footer{padding:64px 24px 48px;transform:none!important}
+  .ghost-sticky{position:static}.ghost-sticky .st{position:static;height:auto}
+  .ghost{position:static;opacity:1!important;margin-bottom:98px;font-size:calc(34/390*100vw)}
+  .news h3{font-size:28px;max-width:320px}
+  .bookform input{font-size:40px}
+  .bookform .send{font-size:28px;font-weight:400}
+  .sitemap{margin-top:105px;display:block}
+  .sm{font-size:28px;font-weight:400;letter-spacing:-.01em}
+  .sm a{height:65.5px}
+  .ct-wrap{margin-top:64px}
+  .ct a,.ct b{font-size:28px;font-weight:400;letter-spacing:-.01em}
+  .ct .em{font-size:21px}
+  .ft-bottom{flex-direction:column;gap:16px;margin-top:64px}
+}
+@media (prefers-reduced-motion:reduce){
+  .loader{display:none}
+  .h-intro .ch{opacity:1;transform:none}
+}
+</style>
+</head>
+<body class="loading">
+
+<!-- header -->
+<a class="hdr-logo" href="#top" aria-label="Essential Air Systems home">Essential Air Systems</a>
+<button class="hdr-menu" id="menuBtn" aria-expanded="false" aria-controls="drawer"><span class="t-menu">Menu</span><span class="t-menu" aria-hidden="true">Menu</span><span class="t-close">Close</span><span class="t-close" aria-hidden="true">Close</span></button>
+<div class="dim" id="dim"></div>
+<aside class="drawer" id="drawer" aria-label="Menu">
+  <div class="plus">+</div>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#systems">Systems</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#about">About</a>
+    <a href="#book">Book</a>
+  </nav>
+  <a class="d-call label" href="tel:+12039811555"><span>Technical support</span>203-981-1555</a>
+</aside>
+
+<!-- cursor -->
+<div class="cur" id="cur"><div class="cur-dot"></div></div><div class="cur cur-l" id="curL"><div class="cur-lab">Free estimate</div></div>
+
+<!-- preloader: three cards rise, third expands to full-bleed hero -->
+<div class="loader" id="loader">
+  <div class="bg" id="ldbg"></div>
+  <div class="card c1" id="c1"><img src="../../preview-media/attic-air-handler-wide.jpg" alt=""></div>
+  <div class="card c2" id="c2"><img src="../../preview-media/outdoor-condensers-pair.jpg" alt=""></div>
+  <div class="c3wrap" id="c3w"><div class="c3" id="c3"><img src="../../preview-media/outdoor-condensers-trio.jpg" alt=""></div></div>
+</div>
+
+<!-- hero -->
+<section class="hero" id="top">
+  <div class="hero-in" id="heroIn">
+    <div class="hero-logo hero-ui">Essential Air Systems</div>
+    <div class="slides" id="slides">
+      <div class="slide"><img src="../../preview-media/outdoor-condensers-trio.jpg" alt="Three outdoor units installed beside a blue house">
+        <a class="slide-link" href="#book" aria-label="Request a free estimate"></a>
+        <div class="meta hero-ui label"><div class="cnt">01 <i></i> 03</div><div class="name">Condensing units</div></div></div>
+      <div class="slide"><img src="../../preview-media/outdoor-condensers-pair.jpg" alt="Two condensing units installed beside a white shingle house" loading="lazy">
+        <a class="slide-link" href="#book" aria-label="Request a free estimate" tabindex="-1"></a>
+        <div class="meta hero-ui label"><div class="cnt">02 <i></i> 03</div><div class="name">Outdoor units</div></div></div>
+      <div class="slide"><img src="../../preview-media/attic-air-handler-wide.jpg" alt="Air handler and ductwork installed in an attic" loading="lazy">
+        <a class="slide-link" href="#book" aria-label="Request a free estimate" tabindex="-1"></a>
+        <div class="meta hero-ui label"><div class="cnt">03 <i></i> 03</div><div class="name">Attic air handler</div></div></div>
+    </div>
+    <div class="wordmark hero-ui">
+      <span class="label">Where comfort meets quality &nbsp;/&nbsp; Trumbull, CT</span>
+      <h1>Heating and cooling<br> for Connecticut homes<br> and businesses</h1>
+    </div>
+    <div class="arrows hero-ui">
+      <a class="cta" href="tel:+12039811555">Call 203-981-1555</a>
+      <a class="cta dark" href="#book">Book</a>
+      <button class="nav-arrow" id="prev" aria-label="Previous photo"><svg viewBox="0 0 16 16"><path d="M10 2 4 8l6 6" stroke="#000" stroke-width="1.6" fill="none"/></svg></button>
+      <button class="nav-arrow" id="next" aria-label="Next photo"><svg viewBox="0 0 16 16"><path d="m6 2 6 6-6 6" stroke="#000" stroke-width="1.6" fill="none"/></svg></button>
+    </div>
+    <div class="cta-m hero-ui">
+      <a class="cta" href="tel:+12039811555">Call 203-981-1555</a>
+      <a class="cta dark" href="#book">Book</a>
+    </div>
+    <div class="dots hero-ui" id="dots"><i class="on"></i><i></i><i></i></div>
+  </div>
+</section>
+
+<main>
+  <!-- intro + counters -->
+  <section class="sec grid" id="about">
+    <div class="plus">+</div>
+    <img class="brandmark" src="../../preview-media/logo-eas.png" alt="Essential Air Systems logo" width="1746" height="1568">
+    <div class="span2">
+      <h2 class="h-intro" id="hIntro">Essential Air Systems —<br>your comfort partner, based in Trumbull, Connecticut.</h2>
+      <p class="body p-intro">Essential Air Systems specializes in providing reliable heating and cooling solutions. Our experienced team is dedicated to ensuring the comfort of your home or business in Connecticut.</p>
+      <div class="counters" id="counters">
+        <div class="counter"><div class="num" data-n="5"></div><div class="label">Services</div></div>
+        <div class="counter"><div class="num" data-n="6"></div><div class="label">System types</div></div>
+        <div class="counter"><div class="num" data-n="3"></div><div class="label">Step process</div></div>
+        <div class="counter"><div class="num" data-n="2"></div><div class="label">Phone lines</div></div>
+      </div>
+    </div>
+  </section>
+  <section style="padding:0 var(--m)">
+    <div class="frame par"><img src="../../preview-media/attic-air-handler-wide.jpg" alt="Attic air handler installation under timber rafters" loading="lazy">
+      <span class="corner tl">+</span><span class="corner tr">+</span><span class="corner bl">+</span><span class="corner br">+</span></div>
+    <div class="grid about-txt">
+      <div class="plus">+</div>
+      <div class="span2 body">
+        <p>We provide free consultation and recommend the HVAC system that works best for you.</p>
+        <p><b>Your comfort is our commitment.</b> Home and commercial heating and cooling solutions in Connecticut.</p>
+        <a class="biglink" href="#book">Book <span>→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIGNATURE: pinned photo scale-up + white statement + list wipe -->
+  <section class="vwrap" id="vwrap">
+    <div class="vstage">
+      <div class="vbox" id="vbox">
+        <img class="vmedia" id="vid" src="../../preview-media/boiler-room-gas-boiler.jpg" alt="Gas boiler with copper piping in a boiler room" loading="lazy">
+        <div class="vlogo" id="vlogo">Essential Air Systems</div>
+      </div>
+    </div>
+    <div class="vtext-spacer"><div class="vtext"><h2 class="fit"><span class="fit-d">Free evaluation.<br>Free estimates. We recommend<br>the HVAC system that<br>works best for you.</span><span class="fit-m">Free evaluation.<br>Free estimates.<br>We recommend<br>the HVAC system<br>that works<br>best for you.</span></h2></div></div>
+  </section>
+  <section class="awards" id="systems">
+    <div class="aw-title"><h2>Systems we install</h2><span class="label">/ 6</span></div>
+    <div class="rows has-th" id="rows">
+      <div class="row hov" data-i="0"><span class="label">A/C systems</span><span class="body">Air handlers, condensing units, high efficiency</span><span class="label yr">/ 01</span><img class="th" src="../../preview-media/outdoor-condensers-pair.jpg" alt="" loading="lazy"></div>
+      <div class="row hov" data-i="1"><span class="label">Gas furnaces + AC coil</span><span class="body">Forced air</span><span class="label yr">/ 02</span><img class="th" src="../../preview-media/bryant-furnace-a.jpg" alt="" loading="lazy"></div>
+      <div class="row hov" data-i="2"><span class="label">Boilers, oil or gas</span><span class="body">Hydronic</span><span class="label yr">/ 03</span><img class="th" src="../../preview-media/oil-boiler.jpg" alt="" loading="lazy"></div>
+      <div class="row hov" data-i="3"><span class="label">Heat pumps</span><span class="body">Installation &amp; replacement</span><span class="label yr">/ 04</span><img class="th" src="../../preview-media/outdoor-condensers-trio.jpg" alt="" loading="lazy"></div>
+      <div class="row hov" data-i="4"><span class="label">Hydro air</span><span class="body">Installation &amp; replacement</span><span class="label yr">/ 05</span><img class="th" src="../../preview-media/furnace-room-wide.jpg" alt="" loading="lazy"></div>
+      <div class="row hov" data-i="5"><span class="label">Ductless mini splits</span><span class="body">Installation &amp; replacement</span><span class="label yr">/ 06</span><img class="th" src="../../preview-media/outdoor-mini-split-heat-pumps.jpg" alt="" loading="lazy"></div>
+    </div>
+  </section>
+  <div class="aw-img" id="awImg">
+    <img src="../../preview-media/outdoor-condensers-pair.jpg" alt="" loading="lazy"><img src="../../preview-media/bryant-furnace-a.jpg" alt="" loading="lazy"><img src="../../preview-media/oil-boiler.jpg" alt="" loading="lazy"><img src="../../preview-media/outdoor-condensers-trio.jpg" alt="" loading="lazy"><img src="../../preview-media/furnace-room-wide.jpg" alt="" loading="lazy"><img src="../../preview-media/outdoor-mini-split-heat-pumps.jpg" alt="" loading="lazy">
+  </div>
+
+  <!-- services: title, image, accordion, process list -->
+  <section class="services grid" id="services">
+    <div class="plus">+</div>
+    <div class="span2"><h2>Services</h2><p class="body lead">Evaluations, installation and replacement, maintenance and repairs, service calls and emergency calls for homes and businesses in Connecticut.</p></div>
+  </section>
+  <div class="svc-frame"><div class="frame par"><img src="../../preview-media/attic-air-handler-ducts.jpg" alt="Air handler with insulated ductwork in an attic" loading="lazy">
+    <span class="corner tl">+</span><span class="corner tr">+</span><span class="corner bl">+</span><span class="corner br">+</span></div></div>
+  <div class="acc" id="acc">
+    <div class="acc-row"><button class="acc-head" aria-expanded="false"><span class="label">/ 01</span><h3>Evaluations <i></i></h3></button>
+      <div class="acc-body"><div><p class="body">We provide free consultation and recommend the HVAC system that works best for you.</p></div></div></div>
+    <div class="acc-row"><button class="acc-head" aria-expanded="false"><span class="label">/ 02</span><h3>Installation &amp; replacement <i></i></h3></button>
+      <div class="acc-body"><div><p class="body">Our installation service ensures that your HVAC system is set up for maximum efficiency and performance.</p></div></div></div>
+    <div class="acc-row"><button class="acc-head" aria-expanded="false"><span class="label">/ 03</span><h3>Maintenance &amp; repairs <i></i></h3></button>
+      <div class="acc-body"><div><p class="body">We provide timely maintenance to prevent unexpected breakdowns and extend the lifespan of your system.</p></div></div></div>
+    <div class="acc-row"><button class="acc-head" aria-expanded="false"><span class="label">/ 04</span><h3>Service calls <i></i></h3></button>
+      <div class="acc-body"><div><p class="body">Our team promptly responds to service calls, ensuring any HVAC issues are resolved quickly and efficiently.</p></div></div></div>
+    <div class="acc-row"><button class="acc-head" aria-expanded="false"><span class="label">/ 05</span><h3>Emergency calls <i></i></h3></button>
+      <div class="acc-body"><div><p class="body">We are available for emergency calls to ensure your comfort is maintained at all times.</p></div></div></div>
+  </div>
+  <section style="padding:0 var(--m)">
+    <div class="awards plain" id="process">
+      <div class="aw-title"><h2>How it works</h2><span class="label">/ 3</span></div>
+      <div class="rows">
+        <div class="row"><span class="label">Evaluation</span><span class="body">An evaluation first, then the system your home needs. We guide you to the most convenient option.</span><span class="label yr">/ 01</span></div>
+        <div class="row"><span class="label">Maintenance and repairs</span><span class="body">Timely maintenance and repairs, so your home stays comfortable year-round.</span><span class="label yr">/ 02</span></div>
+        <div class="row"><span class="label">Service calls</span><span class="body">A prompt response to service calls.</span><span class="label yr">/ 03</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- partners -->
+  <section class="partners" id="providers">
+    <div class="grid">
+      <div class="plus">+</div>
+      <div class="span2"><h2>Equipment<br>providers</h2><p class="body lead">Trusted by recognized HVAC equipment providers.</p></div>
+    </div>
+    <div class="tiles">
+      <div class="tile"><i></i><i></i><i></i><i></i><img src="partner-bryant.png" alt="Bryant Heating &amp; Cooling Systems" loading="lazy"></div>
+      <div class="tile"><i></i><i></i><i></i><i></i><img src="partner-plimpton-hills.png" alt="Plimpton &amp; Hills" loading="lazy"></div>
+      <div class="tile"><i></i><i></i><i></i><i></i><img src="partner-homans.png" alt="Homans Associates" loading="lazy"></div>
+    </div>
+    <div class="grid tile-names">
+      <div class="plus">+</div>
+      <p class="span2 body">Bryant Heating &amp; Cooling Systems, Plimpton &amp; Hills and Homans Associates.</p>
+    </div>
+  </section>
+
+  <!-- gallery: teaser frame + stacked frames -->
+  <section class="gallery" id="gallery">
+    <div class="frame short par"><img src="../../preview-media/furnace-room-wide.jpg" alt="Air handler, ductwork and piping in a mechanical room" loading="lazy">
+      <span class="corner tl">+</span><span class="corner tr">+</span><span class="corner bl">+</span><span class="corner br">+</span></div>
+    <div class="grid gal-txt">
+      <div class="plus">+</div>
+      <div class="span2">
+        <h2 class="h-intro in" style="max-width:560px">Gallery: our installations</h2>
+        <p class="body p-intro">Attics, basements, boiler rooms and outdoor units. Every photo on this page is an Essential Air Systems job.</p>
+        <div class="gal-stack">
+          <div class="frame par"><img src="../../preview-media/bryant-furnace-b.jpg" alt="Bryant gas furnace installed in a basement" loading="lazy">
+            <span class="corner tl">+</span><span class="corner tr">+</span><span class="corner bl">+</span><span class="corner br">+</span></div>
+          <div class="frame par"><img src="../../preview-media/outdoor-mini-split-heat-pumps.jpg" alt="Two wall-mounted outdoor units on tan siding" loading="lazy">
+            <span class="corner tl">+</span><span class="corner tr">+</span><span class="corner bl">+</span><span class="corner br">+</span></div>
+        </div>
+        <a class="biglink" href="#book">Free estimate <span>→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- testimonials: ticker behind portrait frame, quote, arrows -->
+  <section class="testi" id="reviews">
+    <div class="tick" id="tick" aria-hidden="true">Essential Air Systems ~ Essential Air Systems ~ Essential Air Systems ~ Essential Air Systems ~ Essential Air Systems ~ Essential Air Systems ~ Essential Air Systems ~ Essential Air Systems ~&nbsp;</div>
+    <div class="tview">
+      <div class="tslides" id="tslides">
+        <div class="tslide">
+          <div class="tq"><blockquote>“Ricky was a pleasure to work with. Easy communication, timely and thorough service, fair pricing. I would absolutely hire him and his team again. They fixed my air conditioning after multiple failed attempts by a different technician.”</blockquote><cite>— Christine Meche</cite></div>
+          <div class="tport par"><img src="../../preview-media/oil-boiler.jpg" alt="Boiler installation with copper piping" loading="lazy"></div>
+        </div>
+        <div class="tslide">
+          <div class="tq"><blockquote>“I've been using Essential Air Systems for 3 years now. They are a rock solid team. They installed my new unit and have been servicing it ever since. Highly recommended.”</blockquote><cite>— Patrick Robertson</cite></div>
+          <div class="tport par"><img src="../../preview-media/bryant-furnace-a.jpg" alt="Bryant furnace installation" loading="lazy"></div>
+        </div>
+      </div>
+    </div>
+    <div class="tarrows">
+      <button id="tprev" aria-label="Previous review"><svg viewBox="0 0 16 16"><path d="M10 2 4 8l6 6" stroke="#fff" stroke-width="1.6" fill="none"/></svg></button>
+      <button id="tnext" aria-label="Next review"><svg viewBox="0 0 16 16"><path d="m6 2 6 6-6 6" stroke="#fff" stroke-width="1.6" fill="none"/></svg></button>
+    </div>
+  </section>
+</main>
+
+<!-- footer: rises at 0.73x (translateY -480 -> 0) with ghost wordmark fading to 0.12 -->
+<div class="foot-wrap" id="footWrap">
+  <footer class="footer" id="footer">
+    <div class="ghost-sticky"><div class="st"><div class="ghost" id="ghost"><span>Essential Air Systems</span></div></div></div>
+    <div class="ft-inner grid">
+      <div></div>
+      <div class="span2">
+        <div class="news" id="book"><h3>Request a free evaluation. Tell us what you need and we will be in touch.</h3>
+          <form class="bookform" id="bookForm" novalidate>
+            <label><span>Your name</span><input type="text" name="name" placeholder="Your name" autocomplete="name"></label>
+            <label><span>Your phone</span><input type="tel" name="phone" placeholder="Your phone" autocomplete="tel"></label>
+            <label><span>What you need</span><input type="text" name="need" placeholder="What you need"></label>
+            <button class="send" type="button">Send request <span>→</span></button>
+          </form>
+          <p class="fine">Free evaluation. Free estimates. Prefer to talk? Call technical support on <a href="tel:+12039811555">203-981-1555</a>.</p></div>
+      </div>
+      <div class="sitemap">
+        <div><div class="label">/ Sitemap</div>
+          <div class="sm"><a href="#top">Home</a><a href="#services">Services</a><a href="#systems">Systems</a><a href="#gallery">Gallery</a><a href="#about">About</a><a href="#book">Book</a></div></div>
+        <div class="ct-wrap"><div class="label">/ Contact</div>
+          <div class="ct">
+            <div><small>Technical support</small><a href="tel:+12039811555">203-981-1555</a></div>
+            <div><small>Office and billing</small><a href="tel:+12036673368">203-667-3368</a></div>
+            <div><small>Email</small><a class="em" href="mailto:theoffice@essentialairsystems.net">theoffice@essentialairsystems.net</a></div>
+            <div><small>Hours</small><b>Mon–Fri 8:30 am – 4:00 pm</b></div>
+            <div><small>Based in</small><b>Trumbull, CT</b></div>
+          </div></div>
+      </div>
+    </div>
+    <div class="ft-bottom label ft-inner"><span>Copyright 2026 Essential Air Systems. All rights reserved.</span><a href="#top">↑ Back to top</a></div>
+  </footer>
+</div>
+
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const $$ = (s) => [...document.querySelectorAll(s)];
+  const mq = matchMedia('(max-width: 809.98px)');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+  const lerp = (a, b, t) => a + (b - a) * t;
+  const B = document.body;
+  const qs = new URLSearchParams(location.search);
+  const testY = qs.has('y') ? parseFloat(qs.get('y')) : null;
+
+  /* ---------- preloader ---------- */
+  const H = innerHeight;
+  const quartOut = 'cubic-bezier(0.25, 1, 0.5, 1)';
+  let done = false;
+  const finish = () => {
+    if (done) return; done = true;
+    const l = $('#loader'); l && l.remove();
+    B.classList.remove('loading');
+    setTimeout(() => B.classList.add('hero-on'), 350);
+    setTimeout(() => B.classList.add('ready'), 350);
+    if (testY !== null) { scrollTo(0, testY); if (qs.has('menu')) toggleMenu(true); }
+    else if (location.hash.length > 1) { const t = document.getElementById(location.hash.slice(1)); t && t.scrollIntoView(); }
+  };
+  if (reduce || testY !== null) { requestAnimationFrame(finish); }
+  else {
+    const rise = (el, restTop, delay) => el.animate(
+      [{ transform: `translateY(${H - restTop}px)` }, { transform: 'translateY(0)' }],
+      { duration: 1500, delay, easing: quartOut, fill: 'both' });
+    const c1 = $('#c1'), c2 = $('#c2'), c3w = $('#c3w'), c3 = $('#c3');
+    const r1 = parseFloat(getComputedStyle(c1).top), r2 = parseFloat(getComputedStyle(c2).top);
+    rise(c1, r1, 0);
+    rise(c2, r2, 206);
+    const c3Rest = H * 0.3;
+    c3w.animate([{ transform: `translateY(${H - c3Rest}px)` }, { transform: 'translateY(0)' }],
+      { duration: 1500, delay: 416, easing: quartOut, fill: 'both' });
+    c3.animate([{ transform: 'scale(.4)' }, { transform: 'scale(1)' }],
+      { duration: 1450, delay: 1040, easing: 'cubic-bezier(.76,0,.24,1)', fill: 'both' })
+      .finished.then(finish, finish);
+    setTimeout(finish, 4000); // safety net
+  }
+
+  /* ---------- menu drawer ---------- */
+  const menuBtn = $('#menuBtn');
+  function toggleMenu(on) {
+    const open = on ?? !B.classList.contains('menu-open');
+    B.classList.toggle('menu-open', open);
+    menuBtn.setAttribute('aria-expanded', open);
+  }
+  menuBtn.addEventListener('click', () => toggleMenu());
+  $('#dim').addEventListener('click', () => toggleMenu(false));
+  $$('.drawer a').forEach((a) => a.addEventListener('click', () => toggleMenu(false)));
+  addEventListener('keydown', (e) => { if (e.key === 'Escape') toggleMenu(false); });
+
+  /* ---------- hero slider ---------- */
+  let idx = 0; const N = 3;
+  const dots = $$('#dots i');
+  const go = (d) => { idx = (idx + d + N) % N; $('#slides').style.transform = `translateX(${-idx * 100}%)`; dots.forEach((x, i) => x.classList.toggle('on', i === idx)); };
+  $('#prev').addEventListener('click', () => go(-1));
+  $('#next').addEventListener('click', () => go(1));
+  const hero = $('#top');
+  const swipe = (el, fn) => { let sx = 0, sy = 0;
+    el.addEventListener('touchstart', (e) => { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, { passive: true });
+    el.addEventListener('touchend', (e) => { const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy; if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.5) fn(dx < 0 ? 1 : -1); }, { passive: true }); };
+  swipe(hero, go);
+  // touch devices: the photo itself is not a link (avoids accidental jumps while swiping)
+  if (matchMedia('(hover: none)').matches) $$('.slide-link').forEach((a) => a.style.pointerEvents = 'none');
+
+  /* ---------- testimonial slideshow + ticker ---------- */
+  let ti = 0; const TN = 2;
+  const tgo = (d) => { ti = (ti + d + TN) % TN; $('#tslides').style.transform = `translateX(${-ti * 100}%)`; };
+  $('#tprev').addEventListener('click', () => tgo(-1));
+  $('#tnext').addEventListener('click', () => tgo(1));
+  swipe($('#reviews'), tgo);
+  const tick = $('#tick'); let tickOn = false, tx = 0, tUnit = 0, tLast = 0;
+  const measureTick = () => { tUnit = tick.scrollWidth / 8; };
+  new IntersectionObserver((es) => { tickOn = es[0].isIntersecting; }).observe($('#reviews'));
+
+  /* ---------- cursor ---------- */
+  const cur = $('#cur'), curL = $('#curL'); let mx = innerWidth / 2, my = innerHeight / 2, cx = mx, cy = my, moved = false;
+  addEventListener('mousemove', (e) => { mx = e.clientX; my = e.clientY; moved = true; });
+
+  /* ---------- intro heading: per-character rise ---------- */
+  const h = $('#hIntro');
+  let ci = 0;
+  const split = (node) => {
+    [...node.childNodes].forEach((n) => {
+      if (n.nodeType === 3) {
+        const frag = document.createDocumentFragment();
+        n.textContent.split(/(\s+)/).forEach((word) => {
+          if (/^\s+$/.test(word)) { frag.appendChild(document.createTextNode(' ')); return; }
+          if (!word) return;
+          const w = document.createElement('span'); w.className = 'w';
+          [...word].forEach((c) => { const s = document.createElement('span'); s.className = 'ch'; s.textContent = c; s.style.transitionDelay = (ci++ * 18) + 'ms'; w.appendChild(s); });
+          frag.appendChild(w);
+        });
+        n.replaceWith(frag);
+      }
+    });
+  };
+  split(h);
+
+  /* ---------- counters (digit roll, plays once) ---------- */
+  $$('.num').forEach((el) => {
+    const n = el.dataset.n;
+    [...n].forEach((d) => {
+      const dg = document.createElement('span'); dg.className = 'digit';
+      const col = document.createElement('span'); col.className = 'col';
+      for (let k = 0; k <= 9; k++) { const s = document.createElement('span'); s.textContent = k; col.appendChild(s); }
+      col.dataset.d = d; dg.appendChild(col); el.appendChild(dg);
+    });
+    el.setAttribute('aria-label', n);
+  });
+  const io = new IntersectionObserver((es) => es.forEach((e) => {
+    const cols = e.target.id === 'counters' ? e.target.querySelectorAll('.col') : [];
+    if (!e.isIntersecting) return;
+    if (e.target === h) { h.classList.add('in'); io.unobserve(h); }
+    if (cols.length) { cols.forEach((c) => { c.style.transform = `translateY(${-c.dataset.d * 100 / 10}%)`; }); io.unobserve(e.target); }
+  }), { rootMargin: '0px 0px -10% 0px' });
+  io.observe(h); io.observe($('#counters'));
+
+  /* ---------- fit text: longest line fills the container ---------- */
+  const fit = $('.fit'), ghost = $('#ghost'), ghostS = ghost.firstElementChild;
+  const doFit = () => {
+    const par = fit.parentElement;
+    fit.style.fontSize = '100px';
+    const w = fit.getBoundingClientRect().width;
+    const target = par.clientWidth - parseFloat(getComputedStyle(par).paddingLeft) * 2;
+    fit.style.fontSize = Math.min(100 * target / w, mq.matches ? 51.19 : 999) + 'px';
+    ghost.style.fontSize = '100px';
+    const gw = ghostS.getBoundingClientRect().width;
+    ghost.style.fontSize = (100 * ghost.clientWidth / gw) + 'px';
+    measureTick();
+  };
+  document.fonts.ready.then(doFit); addEventListener('resize', doFit); doFit();
+
+  /* ---------- list hover image (left edge at cursor, vertically centred) ---------- */
+  const aw = $('#awImg'), awImgs = aw.querySelectorAll('img');
+  let ax = 0, ay = 0;
+  $$('.row.hov').forEach((r) => {
+    r.addEventListener('mouseenter', () => { awImgs.forEach((im, i) => { im.loading = 'eager'; im.classList.toggle('on', i == r.dataset.i); }); aw.style.opacity = 1; });
+    r.addEventListener('mouseleave', () => { aw.style.opacity = 0; });
+  });
+
+  /* ---------- accordion ---------- */
+  $$('.acc-head').forEach((b) => b.addEventListener('click', () => {
+    const row = b.parentElement, open = !row.classList.contains('open');
+    $$('.acc-row.open').forEach((r) => { r.classList.remove('open'); r.firstElementChild.setAttribute('aria-expanded', 'false'); });
+    row.classList.toggle('open', open); b.setAttribute('aria-expanded', open);
+  }));
+
+  /* ---------- request form: not wired up ---------- */
+  $('#bookForm').addEventListener('submit', (e) => e.preventDefault());
+
+  /* ---------- scroll-linked frame loop ---------- */
+  const vwrap = $('#vwrap'), vbox = $('#vbox'), vid = $('#vid'), vlogo = $('#vlogo');
+  const pars = $$('.par');
+  const footWrap = $('#footWrap'), footer = $('#footer');
+  const heroIn = $('#heroIn');
+  const docTop = (el) => el.getBoundingClientRect().top + scrollY;
+  const frame = (t) => {
+    const y = scrollY, vh = innerHeight, mobile = mq.matches;
+    // cursor
+    cx = lerp(cx, mx, 0.2); cy = lerp(cy, my, 0.2);
+    if (moved) {
+      const el = document.elementFromPoint(mx, my);
+      B.classList.toggle('on-hero', !!(el && el.closest('.slide-link')));
+      B.classList.toggle('cur-dark', !!(el && el.closest('.vwrap, .foot-wrap, .drawer, .dim, .tarrows')));
+    }
+    cur.style.transform = curL.style.transform = `translate(${cx}px, ${cy}px)`;
+    ax = lerp(ax, mx, 0.18); ay = lerp(ay, my, 0.18);
+    aw.style.transform = `translate(${ax}px, ${ay - 148}px)`;
+    B.classList.toggle('past', y >= hero.offsetHeight - 2);
+    // hero: content moves at 0.5x scroll while the white main slides over
+    if (!mobile && y < vh * 1.2) heroIn.style.transform = `translateY(${y * 0.5}px)`;
+    // inner-image parallax
+    pars.forEach((f) => {
+      const r = f.getBoundingClientRect(); if (r.bottom < -200 || r.top > vh + 200) return;
+      const img = f.firstElementChild;
+      const extra = img.offsetHeight - f.offsetHeight;
+      const p = clamp((vh - r.top) / (vh + r.height), 0, 1);
+      img.style.transform = `translateY(${-extra * (1 - p)}px)`;
+    });
+    // ticker (only while its section is on screen)
+    if (tickOn && tUnit) { const dt = Math.min(64, t - tLast); tx = (tx + 100 * dt / 1000) % tUnit; tick.style.transform = `translateX(${-tx}px)`; }
+    tLast = t;
+    if (!mobile) {
+      const top = vwrap.getBoundingClientRect().top;
+      const p = clamp(-top / (vh * 0.5), 0, 1);
+      vbox.style.transform = `scale(${0.66 + 0.34 * p})`;
+      vid.style.transform = `scale(${1.2 - 0.2 * p})`;
+      vlogo.style.opacity = 1 - p;
+      const maxY = document.documentElement.scrollHeight - vh;
+      const start = docTop(footWrap) + (parseFloat(footer.dataset.ty) || 0) * 0 - vh;
+      const fp = clamp((y - start) / Math.max(1, maxY - start), 0, 1);
+      footer.style.transform = `translateY(${-480 * (1 - fp)}px)`;
+      ghost.style.opacity = 0.12 * fp;
+    } else { ghost.style.opacity = 1; footer.style.transform = ''; vbox.style.transform = ''; vid.style.transform = ''; }
+    requestAnimationFrame(frame);
+  };
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
