@@ -465,3 +465,15 @@ footer{position:relative;padding:20px;background:transparent;display:flex;flex-d
 [style*="--bg:"]{background-image:var(--bg)!important}
 @media(max-width:700px){/* authored delay .3s [m]; lengthened to .55s so the frame/headline overlap matches the observed live timeline (the live appear-trigger fires ~0.25s after the text onMount clock) [e] */
 .intro-img{background-image:url("../media/outdoor-condensers-pair-1000.webp")}.case .ph{background-image:url("../media/attic-air-handler-wide-1000.webp")}.cta .box{background-image:url("../media/outdoor-mini-split-heat-pumps-1000.webp")}[style*="--bgm:"]{background-image:var(--bgm)!important}}
+
+/* seo_pass.py: detail pages */
+.art .bd{margin-top:18px;color:#4a4f55;font-weight:500}
+.art .bd+.bd{margin-top:12px}
+.art .im+.bd{margin-top:30px}
+.art .more-l{display:inline-block;margin-top:20px;font-size:15px;font-weight:600;letter-spacing:-.45px;border-bottom:1px solid currentColor;padding-bottom:2px}
+.art li a{display:flex;flex:1;justify-content:space-between;gap:14px}
+.art li a:hover{color:var(--green)}
+.art .qa h3{font-size:20px;line-height:27px;letter-spacing:-.6px;font-weight:600;margin-top:30px}
+.art .qa h3:first-of-type{margin-top:22px}
+.art .qa p{margin-top:8px;color:#4a4f55;font-weight:500}
+.checks p b a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor}
